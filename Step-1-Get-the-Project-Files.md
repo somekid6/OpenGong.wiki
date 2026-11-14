@@ -7,7 +7,8 @@ Several build steps need files from the [OpenGong repository](https://github.com
 
 Either works. If you are unsure, download the ZIP.
 
-## Option 1 Download a ZIP
+<details>
+<summary><b>Option 1: Download a ZIP</b></summary>
 
 1. Go to the [OpenGong repository](https://github.com/somekid6/OpenGong).
 2. Click the green **Code** button, then **Download ZIP**.
@@ -15,12 +16,17 @@ Either works. If you are unsure, download the ZIP.
 
 To get updates later, download the ZIP again.
 
-## Option 2.1 Install Git
-
-Git is a free tool that copies the repository to your computer and can pull in later changes with one command. Skip this section if you downloaded the ZIP.
+</details>
 
 <details>
-<summary><b>Install Git on Windows</b></summary>
+<summary><b>Option 2: Clone with Git</b></summary>
+
+### 2.1 Install Git
+
+Git is a free tool that copies the repository to your computer and can pull in later changes with one command.
+
+<details>
+<summary>Install Git on Windows</summary>
 
 1. Go to [git-scm.com/download/win](https://git-scm.com/download/win). The download starts on its own; if it doesn't, click **Click here to download**.
 2. Run the installer. It asks a lot of questions; the default answer is fine for every one, so keep clicking **Next**, then **Install**.
@@ -32,7 +38,7 @@ If you are comfortable with PowerShell, `winget install --id Git.Git -e` does th
 </details>
 
 <details>
-<summary><b>Install Git on macOS</b></summary>
+<summary>Install Git on macOS</summary>
 
 1. Open **Terminal**: press <kbd>Cmd</kbd>+<kbd>Space</kbd>, type `Terminal` and press Enter.
 2. Type `git --version` and press Enter.
@@ -44,7 +50,7 @@ If you already use [Homebrew](https://brew.sh), `brew install git` works too.
 </details>
 
 <details>
-<summary><b>Install Git on Linux</b></summary>
+<summary>Install Git on Linux</summary>
 
 Many distributions already include Git. Open a terminal and type `git --version`. If you get a version number, skip ahead. Otherwise install it with your package manager:
 
@@ -56,7 +62,7 @@ Type your password when asked (nothing appears on screen as you type; that is no
 
 </details>
 
-## Option 2.2 Clone the repository
+### 2.2 Clone the repository
 
 1. Open your terminal: **Git Bash** on Windows, **Terminal** on macOS or Linux.
 2. Move into the folder you want the project in. For your Documents folder, type:
@@ -76,6 +82,8 @@ Type your password when asked (nothing appears on screen as you type; that is no
 
 > [!TIP]
 > Prefer clicking to typing? [GitHub Desktop](https://desktop.github.com/) (Windows and macOS) installs Git for you. Choose **File > Clone repository > URL**, paste `https://github.com/somekid6/OpenGong.git` and click **Clone**. Use **Fetch origin** and then **Pull origin** to update.
+
+</details>
 
 > [!NOTE]
 > The guide calls the top-level folder `OpenGong`. If you downloaded the ZIP, yours is called `OpenGong-main`; everything inside it is the same.
