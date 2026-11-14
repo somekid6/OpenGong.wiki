@@ -1,4 +1,4 @@
-Everything to order before you start. The lists below merge the bills of materials from the [system design](https://github.com/somekid6/OpenGong/blob/main/docs/System-Design.md#12-bill-of-materials-approximate), the [analog board](https://github.com/somekid6/OpenGong/blob/main/hardware/analog-board/fab/opengong-analog-bom.csv) and the [sensor covers](https://github.com/somekid6/OpenGong/blob/main/Sensor%20Cover/README.md#what-to-buy). Prices are rough US figures.
+Everything to order before you start. The lists below merge the bills of materials from the [system design](https://github.com/somekid6/OpenGong/blob/main/docs/System-Design.md#12-bill-of-materials-approximate), the [analog board](https://github.com/somekid6/OpenGong/blob/main/hardware/analog-board/fab/opengong-analog-bom.csv) and the [sensor covers](https://github.com/somekid6/OpenGong/blob/main/Sensor%20Cover/README.md#what-to-buy). Prices are rough US figures as of Nov 2026.
 
 Order the long-lead items first: the Heltec boards, the pot magnets and the PCB ([Step 3](Step-3-Order-the-Analog-Board)).
 
