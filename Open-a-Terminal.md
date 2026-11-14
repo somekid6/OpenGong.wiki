@@ -12,6 +12,18 @@ If a step says any folder will do, you can skip moving into a folder: on Windows
 
 Type `dir` (Windows) or `ls` (macOS / Linux) and press Enter. It lists the files in the current folder. For example, in the `firmware` folder you should see `platformio.ini` in the list.
 
+## Change folder
+
+If the terminal is already open but in the wrong folder, use `cd` (change directory). It works the same way on Windows, macOS and Linux.
+
+- **Go into a folder:** type `cd` followed by a space and the folder name, then press Enter. For example, from the top of the repository, `cd firmware` moves into the `firmware` folder. This only works for a folder that sits directly inside the one you are in now: the terminal does not search your computer for a folder with that name. If you get an error such as "cannot find path" or "no such file or directory", [check where you are](#check-where-you-are), or use the full path described below.
+- **Go up one level:** `cd ..` moves to the folder that contains the current one.
+- **Go straight to a folder:** give the full path, for example `cd C:\Users\you\Documents\OpenGong\firmware` on Windows or `cd ~/Documents/OpenGong/firmware` on macOS / Linux.
+- **Names with spaces:** put the path in quotes, for example `cd "My Projects/OpenGong"`.
+- **Let the terminal type it for you:** type the first few letters of a folder name and press <kbd>Tab</kbd> to complete it. You can also type `cd ` with a space and drag the folder from your file manager into the terminal window to paste its path.
+
+After changing folder, [check where you are](#check-where-you-are) to confirm you ended up in the right place.
+
 ## Tips
 
 - **Open a new terminal after installing something.** A program you just installed (such as Git or PlatformIO) only shows up in terminal windows opened after the install finished. If a command is "not recognised" or "not found" and you know the install finished, close the terminal and open a new one.
