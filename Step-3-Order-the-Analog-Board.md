@@ -18,7 +18,7 @@ If your module differs, change `HELTEC_ROW_SPACING` in [tools/gen_board.py](http
 
 ## 3.2 Upload the gerbers
 
-1. Download [opengong-analog-gerbers.zip](https://github.com/somekid6/OpenGong/blob/main/hardware/analog-board/fab/opengong-analog-gerbers.zip) from the repository. It holds the copper, mask, silkscreen, paste and outline layers plus the Excellon drill files.
+1. Find `opengong-analog-gerbers.zip` in your copy of the project from [Step 1](Step-1-Get-the-Project-Files), under `OpenGong/hardware/analog-board/fab/`. It holds the copper, mask, silkscreen, paste and outline layers plus the Excellon drill files.
 2. Go to any PCB service (JLCPCB, PCBWay, OSH Park, Aisler and others) and upload the zip. The site reads the size and layer count from the files.
 3. Keep the defaults: 1.6 mm thickness, 1 oz copper, HASL or ENIG finish, any solder-mask colour.
 4. Order the minimum quantity, usually 5. Spares are handy.
