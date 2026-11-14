@@ -6,6 +6,43 @@ Both Heltec boards run firmware from the [firmware](https://github.com/somekid6/
 
 Install [PlatformIO](https://platformio.org/install), either as the VS Code extension or with `pip install platformio`. Clone or download the repository.
 
+If you don't have pip yet, it comes with Python:
+
+<details>
+<summary><b>Windows</b></summary>
+
+1. Download Python 3 from [python.org](https://www.python.org/downloads/windows/), or run `winget install Python.Python.3.12`.
+2. In the installer, tick **Add python.exe to PATH** before clicking Install. pip is included.
+3. Open a new terminal and check it works: `py -m pip --version`
+4. Install PlatformIO: `py -m pip install platformio`
+
+</details>
+
+<details>
+<summary><b>macOS</b></summary>
+
+1. Install Python 3 with [Homebrew](https://brew.sh) (`brew install python`) or the installer from [python.org](https://www.python.org/downloads/macos/). pip is included.
+2. Check it works: `python3 -m pip --version`
+3. Install PlatformIO: `python3 -m pip install platformio`
+
+With Homebrew's Python, pip may refuse with an `externally-managed-environment` error. In that case use `brew install platformio` instead.
+
+</details>
+
+<details>
+<summary><b>Linux</b></summary>
+
+1. Install pip from your package manager:
+   - Debian / Ubuntu: `sudo apt install python3-pip python3-venv`
+   - Fedora: `sudo dnf install python3-pip`
+   - Arch: `sudo pacman -S python-pip`
+2. Check it works: `python3 -m pip --version`
+3. Install PlatformIO: `python3 -m pip install --user platformio`
+
+On newer distributions pip may refuse with an `externally-managed-environment` error. In that case install `pipx` from your package manager and run `pipx install platformio`. If `pio` isn't found afterwards, add `~/.local/bin` to your `PATH`.
+
+</details>
+
 The project uses Arduino-ESP32 3.x on the pioarduino platform because the capture code needs the ESP-IDF 5 MCPWM capture driver. PlatformIO fetches the platform and the two libraries (RadioLib and the ThingPulse SSD1306 driver) on the first build, so the first build takes a few minutes and needs an internet connection.
 
 ## 5.2 Settings to check before building
