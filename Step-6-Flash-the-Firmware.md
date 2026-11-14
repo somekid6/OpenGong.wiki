@@ -122,6 +122,8 @@ Label the boards once they are flashed. They look identical.
 
 If the upload can't find the port, hold the board's **PRG** button while plugging in USB, or check that the USB cable carries data and not just power.
 
+If you have both boards plugged in, PlatformIO can't tell them apart and may flash the wrong one. Run `pio device list` to find each board's port (unplug one and see which entry disappears), then add it to the command, for example `pio run -e target -t upload --upload-port COM5` (Windows) or `--upload-port /dev/ttyUSB0` (Linux).
+
 <details>
 <summary><b>Step by step: flash both boards from the command line</b></summary>
 
@@ -160,7 +162,6 @@ Don't use the tick and arrow buttons on the blue bar at the bottom of the window
   - On Windows, the board may need the [Silicon Labs CP210x driver](https://www.silabs.com/developers/usb-to-uart-bridge-vcp-drivers). Install it and plug the board in again.
   - On Linux, if you get "permission denied" on the port, add yourself to the `dialout` group (`sudo usermod -aG dialout $USER`; `uucp` on Arch), then log out and back in.
 - **"Failed to connect" or the upload stalls at "Connecting...":** unplug the board, hold down its **PRG** button, plug it back in while still holding it, release, and run the upload again.
-- **Two boards plugged in at once:** run `pio device list` to see the ports, then add `--upload-port` with the right one, for example `pio run -e target -t upload --upload-port COM5` (Windows) or `--upload-port /dev/ttyUSB0` (Linux).
 - **Errors during the first build about downloads:** check your internet connection and run the same command again. PlatformIO picks up where it left off.
 
 </details>
