@@ -62,8 +62,8 @@ Do this with the Heltec **out** of its sockets:
 
 ## 4.5 First power-up
 
-1. Plug in the Heltec, OLED up, USB-C toward the board edge.
-2. **Attach the LoRa antenna before powering.** Transmitting into an open U.FL connector can damage the radio.
+1. **Attach the LoRa antenna before powering.** Transmitting into an open U.FL connector can damage the radio.
+2. Plug in the Heltec, OLED up, USB-C toward the board edge.
 3. Power the Heltec over USB. Its OLED should light, even without firmware.
 4. Measure, against TP9 (GND):
 
