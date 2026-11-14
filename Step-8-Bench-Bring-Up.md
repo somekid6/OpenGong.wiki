@@ -7,7 +7,7 @@ All of the checks below are typed into the target's serial monitor, so start by 
 1. Lay the plate on something soft so it can't rattle against the bench, and screw the antenna onto the target's Heltec. Don't power a Heltec without its antenna; transmitting into nothing can damage the radio.
 2. Plug the target's Heltec into the computer with a USB-C cable that carries data. This also powers the analog board. The Heltec's OLED should light.
 3. Power the receiver too, from a USB power bank or a second USB port, so you can check the radio link in 8.6. Keep it a few metres away.
-4. Open a terminal in the `firmware` folder, type `pio device monitor --echo` and press Enter. It picks up 115200 baud from `platformio.ini`. The window shows `Terminal on COM5` or similar.
+4. [Open a terminal](Open-a-Terminal) in the `firmware` folder, type `pio device monitor --echo` and press Enter. It picks up 115200 baud from `platformio.ini`. The window shows `Terminal on COM5` or similar.
 5. Type `show` and press Enter. If the target replies with its configuration, you're connected.
 
 If both boards are plugged into the same computer, the monitor may open the receiver instead. Run `pio device list` to find the target's port (unplug the receiver and see which entry disappears), then open it with `pio device monitor --echo -p COM5`, replacing `COM5` with that port. If you see nothing at all, or only garbled characters, see **Step by step: use the serial monitor** in [Step 6.4](Step-6-Flash-the-Firmware#64-check-the-boards-talk-to-each-other).

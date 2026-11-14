@@ -4,18 +4,7 @@ Both Heltec boards run firmware from the [firmware](https://github.com/somekid6/
 
 Install [PlatformIO](https://platformio.org/install), either as the VS Code extension or with `pip install platformio`. You need a copy of the repository on your computer; if you don't have one yet, see [Step 1: Get the Project Files](Step-1-Get-the-Project-Files).
 
-<details>
-<summary><b>Step by step: open a terminal in a folder</b></summary>
-
-A terminal is a text window where you type commands. Several steps on this page use one, and most of them have to be run from inside a particular folder.
-
-- **Windows:** open the folder in File Explorer, click in the address bar at the top, type `powershell` and press Enter. A PowerShell window opens already in that folder.
-- **macOS:** open Terminal (in Applications > Utilities), type `cd ` with a space after it, drag the folder from Finder into the Terminal window, and press Enter.
-- **Linux:** in most file managers, right-click inside the folder and choose **Open in Terminal**.
-
-To check where you are, type `dir` (Windows) or `ls` (macOS / Linux) and press Enter. It lists the files in the current folder.
-
-</details>
+Several steps on this page type commands into a terminal. If you haven't used one before, see [Open a Terminal](Open-a-Terminal).
 
 <details>
 <summary><b>Step by step: the VS Code extension (no command line needed)</b></summary>
@@ -37,7 +26,7 @@ If you want the command line version and don't have pip yet, it comes with Pytho
 
 1. Download Python 3 from [python.org](https://www.python.org/downloads/windows/), or run `winget install Python.Python.3.12`.
 2. In the installer, tick **Add python.exe to PATH** before clicking Install. pip is included.
-3. Open a new terminal (any folder will do; see **open a terminal in a folder** above) and check it works: `py -m pip --version`
+3. Open a new terminal (any folder will do; see [Open a Terminal](Open-a-Terminal)) and check it works: `py -m pip --version`
 4. Install PlatformIO: `py -m pip install platformio`
 
 </details>
@@ -46,7 +35,7 @@ If you want the command line version and don't have pip yet, it comes with Pytho
 <summary><b>macOS</b></summary>
 
 1. Install Python 3 with [Homebrew](https://brew.sh) (`brew install python`) or the installer from [python.org](https://www.python.org/downloads/macos/). pip is included.
-2. Open a new terminal (any folder will do; see **open a terminal in a folder** above) and check it works: `python3 -m pip --version`
+2. Open a new terminal (any folder will do; see [Open a Terminal](Open-a-Terminal)) and check it works: `python3 -m pip --version`
 3. Install PlatformIO: `python3 -m pip install platformio`
 
 With Homebrew's Python, pip may refuse with an `externally-managed-environment` error. In that case use `brew install platformio` instead.
@@ -60,7 +49,7 @@ With Homebrew's Python, pip may refuse with an `externally-managed-environment` 
    - Debian / Ubuntu: `sudo apt install python3-pip python3-venv`
    - Fedora: `sudo dnf install python3-pip`
    - Arch: `sudo pacman -S python-pip`
-2. Open a new terminal (any folder will do; see **open a terminal in a folder** above) and check it works: `python3 -m pip --version`
+2. Open a new terminal (any folder will do; see [Open a Terminal](Open-a-Terminal)) and check it works: `python3 -m pip --version`
 3. Install PlatformIO: `python3 -m pip install --user platformio`
 
 On newer distributions pip may refuse with an `externally-managed-environment` error. In that case install `pipx` from your package manager and run `pipx install platformio`. If `pio` isn't found afterwards, add `~/.local/bin` to your `PATH`.
@@ -108,7 +97,7 @@ Both boards must use the same LoRa settings, so if you change the band or networ
 
 **Attach each board's antenna before powering it.**
 
-Open a terminal in the `firmware` folder (see **open a terminal in a folder** in [step 6.1](#61-install-platformio)) and type `dir` (Windows) or `ls` (macOS / Linux). You should see `platformio.ini` in the list. Then run:
+Open a terminal in the `firmware` folder (see [Open a Terminal](Open-a-Terminal)) and type `dir` (Windows) or `ls` (macOS / Linux). You should see `platformio.ini` in the list. Then run:
 
 ```
 pio run -e target   -t upload     # with the target board plugged in over USB
@@ -153,7 +142,7 @@ Don't use the tick and arrow buttons on the blue bar at the bottom of the window
 <details>
 <summary><b>If the upload fails</b></summary>
 
-- **`pio` is not recognised / command not found:** close the terminal and open a new one, since the install only shows up in new windows. On Windows, try `py -m platformio` in place of `pio`. On macOS or Linux, try `python3 -m platformio`.
+- **`pio` is not recognised / command not found:** close the terminal and [open a new one](Open-a-Terminal), since the install only shows up in new windows. On Windows, try `py -m platformio` in place of `pio`. On macOS or Linux, try `python3 -m platformio`.
 - **No serial port found, or the board doesn't appear:**
   - Try another USB cable. Many cables that come with chargers carry power only.
   - Try another USB port, plugging directly into the computer rather than through a hub.
@@ -174,12 +163,12 @@ With both boards powered and a few metres apart:
 The serial monitor is a text window where you type commands to a board and read its replies. You will use it here and again during calibration.
 
 1. Plug the board you want to talk to into the computer over USB. Power the other board from a USB power bank or a second USB port.
-2. In a terminal in the `firmware` folder (see **open a terminal in a folder** in [step 6.1](#61-install-platformio)), type `pio device monitor --echo` and press Enter. (In the VS Code extension, click **target** > **General** > **Monitor** instead. That monitor doesn't show what you type, but the commands still work.)
+2. In a terminal in the `firmware` folder (see [Open a Terminal](Open-a-Terminal)), type `pio device monitor --echo` and press Enter. (In the VS Code extension, click **target** > **General** > **Monitor** instead. That monitor doesn't show what you type, but the commands still work.)
 3. The window shows `Terminal on COM5` or similar, then sits waiting. Lines the board prints appear here as they happen.
 4. Type a command, such as `show`, and press **Enter**. The board's reply appears below it. `--echo` makes the letters you type show up as you type them; without it you are typing blind, though the command still works.
 5. To close the monitor, press **Ctrl+C**. Close it before flashing again, because the upload can't use the port while the monitor has it open.
 
-If both boards are plugged into the same computer, `pio device monitor` asks which port to use, or picks the first one. Run `pio device list` to see which port is which (unplug one board and see which entry disappears), then open each in its own terminal window with `pio device monitor --echo -p COM5`, replacing `COM5` with the right port (`/dev/ttyUSB0` or `/dev/cu.usbserial-...` on Linux or macOS).
+If both boards are plugged into the same computer, `pio device monitor` asks which port to use, or picks the first one. Run `pio device list` to see which port is which (unplug one board and see which entry disappears), then open each in its own [terminal window](Open-a-Terminal) with `pio device monitor --echo -p COM5`, replacing `COM5` with the right port (`/dev/ttyUSB0` or `/dev/cu.usbserial-...` on Linux or macOS).
 
 If you only see garbled characters, the speed is wrong. `pio device monitor` run from the `firmware` folder picks up 115200 from `platformio.ini` automatically; other serial programs, such as the Arduino IDE's Serial Monitor, need 115200 set by hand.
 

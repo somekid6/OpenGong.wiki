@@ -19,7 +19,7 @@ To get updates later, download the ZIP again.
 <details>
 <summary><b>Option 2: Clone with Git</b></summary>
 
-### 2.1 Install Git
+### Install Git
 
 Git is a free tool that copies the repository to your computer and can pull in later changes with one command.
 
@@ -28,10 +28,10 @@ Git is a free tool that copies the repository to your computer and can pull in l
 
 1. Go to [git-scm.com/download/win](https://git-scm.com/download/win). The download starts on its own; if it doesn't, click **Click here to download**.
 2. Run the installer. It asks a lot of questions; the default answer is fine for every one, so keep clicking **Next**, then **Install**.
-3. When it finishes, open the Start menu and search for **Git Bash**. This is the terminal window you will type the commands into.
+3. When it finishes, open a new PowerShell window (see [Open a Terminal](Open-a-Terminal)). A window that was already open before the install won't find `git`, so close it and open a new one.
 4. Check it works by typing `git --version` and pressing Enter. You should see something like `git version 2.47.0`.
 
-If you are comfortable with PowerShell, `winget install --id Git.Git -e` does the same install in one line. Close and reopen PowerShell afterwards so it can find `git`.
+If you are comfortable with PowerShell, `winget install --id Git.Git -e` does the same install in one line. The installer also adds a **Git Bash** terminal to the Start menu. You can use it instead of PowerShell if you prefer, but you don't need it.
 
 </details>
 
@@ -50,7 +50,7 @@ If you already use [Homebrew](https://brew.sh), `brew install git` works too.
 <details>
 <summary>Install Git on Linux</summary>
 
-Many distributions already include Git. Open a terminal and type `git --version`. If you get a version number, skip ahead. Otherwise install it with your package manager:
+Many distributions already include Git. [Open a terminal](Open-a-Terminal) and type `git --version`. If you get a version number, skip ahead. Otherwise install it with your package manager:
 
 - Debian / Ubuntu / Linux Mint: `sudo apt update && sudo apt install git`
 - Fedora: `sudo dnf install git`
@@ -60,9 +60,9 @@ Type your password when asked (nothing appears on screen as you type; that is no
 
 </details>
 
-### 2.2 Clone the repository
+### Clone the repository
 
-1. Open your terminal: **Git Bash** on Windows, **Terminal** on macOS or Linux.
+1. Open your terminal: **PowerShell** on Windows, **Terminal** on macOS or Linux (see [Open a Terminal](Open-a-Terminal) if you haven't used one before). Any folder will do.
 2. Move into the folder you want the project in. For your Documents folder, type:
    ```
    cd ~/Documents
