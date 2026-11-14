@@ -78,7 +78,57 @@ Cover the box, the cables and the bottom of the plate with a steel shield such a
 
 ## 10.8 Receiver end
 
-The receiver needs no box for bench use. For a day at the range, any small case with the antenna outside works. Keep its dipole vertical, off the bench, away from vehicles and not where people stand. A 2–3 m pole at the firing line is the cheapest range upgrade.
+The receiver needs no box on the bench. Away from the bench it goes in one of two cases:
+
+| | Personal case | Range-mounted box |
+| --- | --- | --- |
+| For | Carrying to the range and home again | A receiver that stays at the firing line |
+| Build | A printed Heltec V3 case from an existing project | A sealed junction box, built to the same outdoor standard as the target box |
+| Power | A Li-ion cell in the case, or a USB power bank | A power bank or range power, plugged in on the day |
+| Antenna | Dipole screwed straight onto the case | Dipole on a 2–3 m pole, fed by coax |
+
+Whichever case you use, keep the dipole vertical, off the bench, away from vehicles and not where people stand. A 2–3 m pole at the firing line is the cheapest range upgrade.
+
+### 10.8.1 Personal case
+
+The receiver is a bare Heltec WiFi LoRa 32 V3. That's a popular Meshtastic board, so plenty of printable cases for it already exist and you don't need to design one. Pick a case that has:
+
+- **A hole for an SMA pigtail.** The best ones have a flat or a nut pocket that stops the connector turning when you screw the antenna on. Skip cases built around the stock spring antenna, because the receiver needs a proper dipole ([Step 2](Step-2-Parts-and-Tools#21-electronics-modules-and-radio)). Check the hole's clearance against your dipole's base diameter.
+- **A window over the OLED**, so you can read the Wi-Fi name and last hit, and access to the USB-C port and both buttons.
+- **A battery bay**, if you want it cordless. This is optional, since a power bank on a USB cable works too.
+
+Some cases that fit. Other people made these, so check each licence before you share or sell prints:
+
+| Case | Battery | Notes |
+| --- | --- | --- |
+| [H1 case for Heltec V3](https://www.printables.com/model/741974-h1-case-for-heltec-v3-running-meshtastic) (also on [MakerWorld](https://makerworld.com/en/models/160873)) | Flat LiPo up to 8 × 30 × 49 mm | Built for an SMA pigtail; antenna base up to 10 mm |
+| [Heltec v3 with single 18650](https://www.printables.com/model/935738-heltec-v3-with-single-18650-for-meshtastic) | One protected 18650 | Cutout stops the SMA turning; four M2 screws |
+| [Compact 18650 Heltec V3 case](https://www.printables.com/model/1339663-compact-18650-heltec-v3-case-for-meshtastic) | One 18650, swappable | Battery kill switch; antenna base up to 13 mm |
+| [Heltec v3 case for 3000 mAh battery](https://www.printables.com/model/1354283-heltec-v3-case-for-3000mah-battery) | 3000 mAh flat cell | Snap-together; a tight fit |
+
+**Print it in PETG**, like the covers. PLA goes soft in a car parked in the sun.
+
+**If you fit a battery:**
+
+- The Heltec has its own charger and a 2-pin JST SH 1.25 mm battery socket that charges over USB-C. Cells sold with that plug don't follow one polarity standard. **Before plugging a cell in, check that its red lead lines up with the + mark on the board.** A reversed cell destroys the board.
+- Use a protected cell (one with a built-in protection circuit).
+- The Wi-Fi network stays on the whole time, so expect a draw of roughly 100 mA. That's about 8–10 hours from a 1000 mAh cell, and a full day from a 3000 mAh 18650. These are estimates, so time yours on the bench before relying on it.
+
+### 10.8.2 Range-mounted box
+
+A receiver that stays at the range is outdoors all year, just like the target box. Build it to the same standard as [10.2](#102-prepare-the-box): an IP65/IP67 polycarbonate or ABS box, cable glands and connectors on the **bottom face only**, a bulkhead SMA with an O-ring, an ePTFE breather vent and silica gel, and a conformal-coated board. It doesn't swing or take hits, so the shock-proofing can be lighter. These things differ from the target box:
+
+- **Box size.** Only the Heltec goes inside: no analog board and no sensor cables. About 100 × 70 × 50 mm is plenty. Hold the board in a printed tray, or with foam and a cable tie, so it can't rattle.
+- **Plastic only, never metal.** The Heltec's Wi-Fi antenna is on the board, inside the box. A metal box, or a metal plate behind the box, blocks the network that phones join. Polycarbonate and ABS let Wi-Fi through with little loss.
+- **Clear lid.** It's more useful here than on the target. The OLED shows the Wi-Fi name and the last hit, so you can see the receiver is alive without opening the box.
+- **Antenna on a pole.** Run RG316 coax from the bulkhead SMA up to a vertical dipole on a 2–3 m pole. You can mount the box on the same pole. The coax chain is the same as the target's ([Step 2](Step-2-Parts-and-Tools#21-electronics-modules-and-radio)).
+- **Placement.** Put it behind the firing line, to one side of the bench, out of the line of fire, the muzzle blast and the ejected brass. Keep it within the 10–30 m Wi-Fi range of where people will use their phones ([Step 11](Step-11-Range-Setup-and-First-Shots#114-set-up-the-web-app-for-the-plate)). Shade it if you can: a box in full sun gets much hotter than the air. A light grey or clear box stays cooler than a dark one.
+- **Don't leave a battery in it.** A lithium cell left in the box bakes in summer, can't be charged below freezing, and nobody is around to watch it. Bring the power with you instead:
+  - **Plug in on the day (recommended).** Fit an IP67 panel-mount USB-C socket with a tethered cap on the bottom face. Bring a power bank, keep it under the bench, plug it in when you arrive and take it home when you leave. The bank must not switch itself off at low current ([Step 2](Step-2-Parts-and-Tools#21-electronics-modules-and-radio)).
+  - **Range power.** If the range has an outdoor outlet, use an outdoor-rated USB supply in its own weatherproof box, on a GFCI/RCD-protected outlet.
+  - Running it unattended around the clock needs about 12 Wh a day. That means solar and a battery sized for cloudy weeks, which this guide doesn't cover.
+- **Change the Wi-Fi name and password.** The web app has no login beyond the Wi-Fi password, and anyone on the network can clear shots or start a calibration. The default password `opengong` is published in this wiki. Set your own `OG_WIFI_SSID` and `OG_WIFI_PASS` before flashing a receiver that stays at a shared range ([Step 6](Step-6-Flash-the-Firmware)).
+- **Theft and tampering.** Fix the box to its post with security screws, or put a padlock through the flange.
 
 ## Next
 

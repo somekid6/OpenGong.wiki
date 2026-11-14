@@ -101,5 +101,6 @@ Flagged shots get an amber ring and a note in the app. `sim` shots draw dashed; 
 - Inspect the plate for cratering. Damage changes how waves travel locally.
 - Keep the desiccant fresh and check the box for condensation.
 - If a pod is found off the plate, inspect that sensor's leads and potting before shooting again.
+- Range-mounted receiver: take the power bank home, cap the USB socket, and check its desiccant and lid seal too.
 
 That completes the build. [Troubleshooting](Troubleshooting) covers what to do when something doesn't behave.

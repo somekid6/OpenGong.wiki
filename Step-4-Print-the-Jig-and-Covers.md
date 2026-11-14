@@ -79,6 +79,8 @@ openscad -o clip.stl -D 'part="clip"' $S
 
 Don't print the `assembly` parts; they are previews only.
 
+The receiver's carry case isn't in these models. Print a ready-made Heltec V3 case instead, in PETG; [Step 10](Step-10-Enclosure-and-Mounting#1081-personal-case) lists some that fit and what to look for.
+
 ## 4.5 Print
 
 1. **Test bar first.** Print the 200 mm `test_bar`, measure its length with calipers, and set the XY scale of every jig and cover part in your slicer to 200 ÷ measured length. A bar measuring 199.4 mm needs a scale of 100.3 %. If you print in more than one material, print a bar in each and scale each part from its own bar.
