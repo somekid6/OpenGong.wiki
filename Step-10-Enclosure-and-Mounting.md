@@ -118,6 +118,7 @@ Some cases that fit. Other people made these, so check each licence before you s
 
 A receiver that stays at the range is outdoors all year, just like the target box. Build it to the same standard as [10.2](#102-prepare-the-box): an IP65/IP67 polycarbonate or ABS box, cable glands and connectors on the **bottom face only**, a bulkhead SMA with an O-ring, an ePTFE breather vent and silica gel, and a conformal-coated board. It doesn't swing or take hits, so the shock-proofing can be lighter. These things differ from the target box:
 
+- **Don't skip the vent.** With only a USB socket and an SMA connector in its wall, this box seals tighter than the target's, but it heats and cools every day just the same. Without a vent it pulls humid air past the lid gasket and collects condensation on the board. Fit the M12 ePTFE vent on the bottom face, next to the USB socket, and change the silica gel when it saturates.
 - **Box size.** Only the Heltec goes inside: no analog board and no sensor cables. About 100 × 70 × 50 mm is plenty. Hold the board in a printed tray, or with foam and a cable tie, so it can't rattle.
 - **Plastic only, never metal.** The Heltec's Wi-Fi antenna is on the board, inside the box. A metal box, or a metal plate behind the box, blocks the network that phones join. Polycarbonate and ABS let Wi-Fi through with little loss.
 - **Clear lid.** It's more useful here than on the target. The OLED shows the Wi-Fi name and the last hit, so you can see the receiver is alive without opening the box.
