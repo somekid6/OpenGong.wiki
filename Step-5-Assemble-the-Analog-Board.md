@@ -41,7 +41,7 @@ For example, R35 is channel 3's feedback resistor. Shared parts:
 
 ## 5.3 Soldering order
 
-Use a fine-tip iron, flux and 0.5 mm solder. Fit the low parts first so the board sits flat:
+Use a fine-tip iron, flux and 0.5 mm solder. New to surface mount? Read [Soldering Surface Mount Parts](Soldering-Surface-Mount-Parts) and watch its video first. Fit the low parts first so the board sits flat:
 
 1. **ICs (U1–U6).** Check that each chip's pin-1 dot matches the silkscreen mark. Tack one corner pin, check alignment, then solder the rest. U1–U3 are OPA2350 (lower row) and U4–U6 are TLV3502 (upper row). Don't mix them up: they are the same package.
 2. **BAV99 diodes (D1–D5).** The single pad (pin 3) faces right.

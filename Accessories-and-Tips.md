@@ -10,6 +10,7 @@ Optional extras and how-tos that aren't part of the core build. None of these ar
 | Guide | What it covers |
 | --- | --- |
 | [Acid-Etch an Aiming Target](Acid-Etch-an-Aiming-Target) | Etch a permanent aiming mark into the front face of the AR500 plate, centred on the sensor ring, so it shows through paint and gives you a precise point of aim |
+| [Soldering Surface Mount Parts](Soldering-Surface-Mount-Parts) | How to hand-solder the analog board's 0805, SOT-23 and SOIC-8 parts with an ordinary iron: tack and reflow, drag soldering, fixing bridges. Links a video tutorial. |
 
 ## Suggesting a guide
 
