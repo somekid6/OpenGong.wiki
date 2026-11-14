@@ -7,7 +7,7 @@ Order the long-lead items first: the Heltec boards, the pot magnets and the PCB 
 | Item | Qty | Notes | ~Cost |
 | --- | --- | --- | --- |
 | Heltec WiFi LoRa 32 **V3** | 2 | ESP32-S3 + SX1262 + OLED. One is the target, one the receiver. **Pick the band option for your region:** 902–928 MHz in the US (and anywhere else that uses 915 MHz), 863–870 MHz in the EU. Don't buy the 433 MHz or 470–510 MHz versions: their radio front end and antenna are tuned for the wrong frequency, and the firmware can't fix that. Both boards must be the same band. V3.0, V3.1 and V3.2 all work; a V3.2 needs a one-line firmware change for the battery reading ([Step 6](Step-6-Flash-the-Firmware)). | $40 |
-| 915 MHz dipole antenna (868 MHz in the EU) | 2 | Replace the stock stub antennas. One per board. | $10 |
+| 915 MHz half-wave (sleeve) dipole antenna, SMA (868 MHz in the EU) | 2 | Replace the stock spring stubs; one per board. Not a spring, helical or short quarter-wave whip. Check that it is rated for your band: cheap "LoRa" listings often ship 433 or 868 MHz parts. | $10 |
 | U.FL to SMA bulkhead pigtail | 1 | Antenna feed through the target enclosure wall. | $3 |
 | Flexible coax, RG316 or similar, with SMA ends | 1 run | From the box to the antenna mast, long enough for a slack loop. | $5–10 |
 | USB power bank | 1 | Must supply at least 600 mA and **must not auto-shutoff** at low current. Many banks switch off when the load drops below 50–100 mA; check yours before you rely on it. | $0–20 |
@@ -17,25 +17,25 @@ Order the long-lead items first: the Heltec boards, the pot magnets and the PCB 
 
 The analog board is the only custom PCB. These are the parts that go on it; the bare board itself is ordered in [Step 3](Step-3-Order-the-Analog-Board).
 
-| Qty | Part | Reference designators | Suggested part |
+| Item | Qty | Reference designators | Suggested part |
 | --- | --- | --- | --- |
-| 3 | OPA2350 dual op-amp, SOIC-8 | U1–U3 | TI OPA2350UA |
-| 3 | TLV3502 dual comparator, SOIC-8 | U4–U6 | TI TLV3502AID. **Must be push-pull.** An LMV393 is open-drain and needs pull-ups the board does not have. |
-| 5 | BAV99 dual diode, SOT-23 | D1–D5 | Nexperia BAV99,215 |
-| 5 | 2-way 3.5 mm screw terminal | J1–J5 | Phoenix Contact 1984617 (PT 1,5/2-3,5-H) |
-| 2 | 1×18 female header, 2.54 mm, 8.5 mm tall | J7, J8 | Sullins PPTC181LFBN-RC |
-| 1 | 10 kΩ multi-turn trimmer | RV1 | Bourns 3296W-1-103LF |
-| 1 | 0805 ferrite bead, about 220 Ω at 100 MHz | FB1 | Murata BLM21PG221SN1D |
-| 8 | 10 kΩ 0805 resistor, 1 % | R1–R3, R11, R21, R31, R41, R51 | |
-| 5 | 1 MΩ 0805 resistor, 1 % | R12, R22, R32, R42, R52 | |
-| 5 | 3.3 kΩ 0805 resistor, 1 % | R13, R23, R33, R43, R53 | |
-| 5 | 100 Ω 0805 resistor, 1 % | R14, R24, R34, R44, R54 | |
-| 5 | 9.1 kΩ 0805 resistor, 1 % | R15, R25, R35, R45, R55 | |
-| 5 | 1 kΩ 0805 resistor, 1 % | R16, R26, R36, R46, R56 | |
-| 5 | 1 nF 0805 capacitor, **C0G/NP0**, 50 V | C11, C21, C31, C41, C51 | Not X7R. These set the high-pass filter and need a stable dielectric. |
-| 7 | 100 nF 0805 capacitor, X7R | C4, C101–C106 | |
-| 2 | 1 µF 0805 capacitor, X7R | C1, C2 | |
-| 1 | 10 µF 0805 capacitor, X5R/X7R | C3 | |
+| OPA2350 dual op-amp, SOIC-8 | 3 | U1–U3 | TI OPA2350UA |
+| TLV3502 dual comparator, SOIC-8 | 3 | U4–U6 | TI TLV3502AID. **Must be push-pull.** An LMV393 is open-drain and needs pull-ups the board does not have. |
+| BAV99 dual diode, SOT-23 | 5 | D1–D5 | Nexperia BAV99,215 |
+| 2-way 3.5 mm screw terminal | 5 | J1–J5 | Phoenix Contact 1984617 (PT 1,5/2-3,5-H) |
+| 1×18 female header, 2.54 mm, 8.5 mm tall | 2 | J7, J8 | Sullins PPTC181LFBN-RC |
+| 10 kΩ multi-turn trimmer | 1 | RV1 | Bourns 3296W-1-103LF |
+| 0805 ferrite bead, about 220 Ω at 100 MHz | 1 | FB1 | Murata BLM21PG221SN1D |
+| 10 kΩ 0805 resistor, 1 % | 8 | R1–R3, R11, R21, R31, R41, R51 | |
+| 1 MΩ 0805 resistor, 1 % | 5 | R12, R22, R32, R42, R52 | |
+| 3.3 kΩ 0805 resistor, 1 % | 5 | R13, R23, R33, R43, R53 | |
+| 100 Ω 0805 resistor, 1 % | 5 | R14, R24, R34, R44, R54 | |
+| 9.1 kΩ 0805 resistor, 1 % | 5 | R15, R25, R35, R45, R55 | |
+| 1 kΩ 0805 resistor, 1 % | 5 | R16, R26, R36, R46, R56 | |
+| 1 nF 0805 capacitor, **C0G/NP0**, 50 V | 5 | C11, C21, C31, C41, C51 | Not X7R. These set the high-pass filter and need a stable dielectric. |
+| 100 nF 0805 capacitor, X7R | 7 | C4, C101–C106 | |
+| 1 µF 0805 capacitor, X7R | 2 | C1, C2 | |
+| 10 µF 0805 capacitor, X5R/X7R | 1 | C3 | |
 
 Buy a few spares of every passive; 0805 parts are cheap and easy to lose. Expect about $15–25 for the lot, with the op-amps and comparators making up most of it.
 
