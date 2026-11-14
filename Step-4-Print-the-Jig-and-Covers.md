@@ -1,5 +1,3 @@
-# Step 4: Print the Jig and Covers
-
 Two OpenSCAD models produce every printed part:
 
 - **[opengong_jig.scad](https://github.com/somekid6/OpenGong/blob/main/Placement%20Jig/opengong_jig.scad)**: the placement jig. A ring that sets the position of every sensor and every calibration punch point on the back of the plate, with a swappable adapter for rectangular or round plates.

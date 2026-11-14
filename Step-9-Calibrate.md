@@ -1,5 +1,3 @@
-# Step 9: Calibrate
-
 Calibration measures two things the jig can't give you: the **wave speed** in your plate and each channel's **fixed delay** (cable, sensor and glue differences). It takes about fifteen minutes with the jig and the centre punch. The fit runs on the target board itself, so no laptop is needed, and you can run it from a phone at the firing line.
 
 Recalibrate for every plate, after re-gluing a sensor, and whenever the held-out check drifts.

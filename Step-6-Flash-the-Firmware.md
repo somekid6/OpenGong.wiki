@@ -1,5 +1,3 @@
-# Step 6: Flash the Firmware
-
 Both Heltec boards run firmware from the [firmware](https://github.com/somekid6/OpenGong/tree/main/firmware) folder of the repository. The **target** build goes on the board that plugs into the analog board; the **receiver** build goes on the stock board at the firing line. This step needs only the two Heltec boards and their antennas, so you can do it before the analog board is assembled.
 
 ## 6.1 Install PlatformIO

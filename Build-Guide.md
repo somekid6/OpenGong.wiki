@@ -1,5 +1,3 @@
-# Build Guide
-
 This guide takes you from a bare AR500 plate and a parts order to a calibrated target reporting hits to your phone. It pulls the build-relevant steps from the project's design documents into one sequence. Where a step needs the reasoning behind a choice, it links to the relevant section of the [system design](https://github.com/somekid6/OpenGong/blob/main/docs/System-Design.md).
 
 > [!WARNING]

@@ -1,5 +1,3 @@
-# Step 5: Assemble the Analog Board
-
 Solder the parts onto the bare board from [Step 3](Step-3-Order-the-Analog-Board), then check it before the Heltec goes in. Keep the [assembly drawing](https://github.com/somekid6/OpenGong/blob/main/hardware/analog-board/docs/opengong-analog-assembly.pdf) and [schematic](https://github.com/somekid6/OpenGong/blob/main/hardware/analog-board/docs/opengong-analog-schematic.pdf) open.
 
 ## 5.1 What the board does

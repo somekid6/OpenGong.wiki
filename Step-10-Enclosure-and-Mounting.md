@@ -1,5 +1,3 @@
-# Step 10: Enclosure and Mounting
-
 Box the electronics, hang the box from the plate, fit the sensor pods and clips, and put the antenna and power bank on a fixed post. The arrangement matters: the sensor cables must stay short, nothing may touch the plate except the sensors and the magnets, and everything must stay behind the plate.
 
 ![Five cover pods and three cable clips on a 12 in round plate, seen from the back face, with the box drawn see-through](images/cover_render.png)

@@ -1,5 +1,3 @@
-# Troubleshooting
-
 Symptoms grouped by build stage. Each entry says what to check first. Where a fix involves a firmware change, both boards may need reflashing; the entry says so. Click an entry to expand it.
 
 ## Analog board

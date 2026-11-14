@@ -1,5 +1,3 @@
-# OpenGong wiki
-
 OpenGong is an open-source electronic steel target. Five piezo sensors glued to the back of an AR500 plate time the shock wave from each impact, and an ESP32-S3 locates the hit to about 5 mm by time-difference-of-arrival multilateration. A LoRa radio sends each hit to a receiver at the firing line, which draws it on a web app on your phone.
 
 > [!WARNING]

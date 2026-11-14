@@ -1,5 +1,3 @@
-# Step 3: Order the Analog Board
-
 The analog board is a 100 × 100 mm, 2-layer PCB carrying the five sensor channels. The target's Heltec V3 plugs straight into it. The receiver needs no custom board.
 
 ![Top of the analog board](images/opengong-analog-top.png)

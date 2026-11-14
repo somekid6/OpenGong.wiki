@@ -1,5 +1,3 @@
-# Step 1: Get the Project Files
-
 Several build steps need files from the [OpenGong repository](https://github.com/somekid6/OpenGong): the board files ([Step 3](Step-3-Order-the-Analog-Board)), the 3D-print models ([Step 4](Step-4-Print-the-Jig-and-Covers)) and the firmware ([Step 6](Step-6-Flash-the-Firmware)). Get a copy onto your computer before you start. There are two ways:
 
 - **Download a ZIP** (Option 1). Nothing to install. To get updates later, you download it again.

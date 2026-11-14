@@ -1,5 +1,3 @@
-# Soldering Surface Mount Parts
-
 Most of the analog board in [Step 5](Step-5-Assemble-the-Analog-Board) is surface mount: six SOIC-8 chips, five SOT-23 diodes and about fifty 0805 resistors and capacitors. If you've only soldered through-hole parts before, this looks harder than it is. These are among the largest surface-mount packages, and you can solder all of them with an ordinary fine-tip iron. This page covers the techniques and links a good video so you can watch them first.
 
 ## Watch first

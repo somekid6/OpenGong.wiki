@@ -1,5 +1,3 @@
-# Step 11: Range Setup and First Shots
-
 Set the target up at the range, prove the radio link before anyone shoots, then fire the first group and compare the reported hits to the marks on the plate.
 
 > [!WARNING]

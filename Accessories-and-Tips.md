@@ -1,5 +1,3 @@
-# Accessories and Tips
-
 Optional extras and how-tos that aren't part of the core build. None of these are needed for OpenGong to work. Finish the [Build Guide](Build-Guide) first, or at least read it, so you know how each one fits with the sensors, calibration and range setup.
 
 > [!WARNING]

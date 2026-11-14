@@ -1,5 +1,3 @@
-# Step 8: Bench Bring-Up
-
 With the sensors wired to the board and the Heltec flashed, bring the target up on the bench and prove that each part works before you calibrate. Work through the checks in order; each one depends on the one before.
 
 ## 8.1 Connect to the target

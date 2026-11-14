@@ -1,5 +1,3 @@
-# Step 7: Glue and Wire the Sensors
-
 This is the step that sets the accuracy of the whole system. Each piezo disc has to be bonded to bright steel through a thin, rigid glue layer, at the position the jig gives it, and wired so that nothing can tug on it. Work carefully and don't rush the glue.
 
 ## 7.1 Optional: bench test on an offcut first
