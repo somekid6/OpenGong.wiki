@@ -30,18 +30,7 @@ Rules that apply to every round:
 
 Rounds that don't work: **buckshot and birdshot**, because many pellets arrive within microseconds of each other and different sensors trigger on different pellets. Also **two hits within one hold-off** (250 ms by default), from two shooters on one plate or automatic fire; only the first is recorded.
 
-## 11.2 Firmware settings per round
-
-| Round | Plate thickness (`set h`) | Hold-off (`set hold`) | What to watch |
-| --- | --- | --- | --- |
-| Rimfire and handgun | 6.35 (1/4 in) or 9.5 (3/8 in) | 250 (default) | Weak signals. Check that the far sensors catch the fast wave: hits near the edge of the ring should not be flagged `high_resid`. |
-| 5.56/.223 | 9.5 | 250 | Reference case |
-| Full-power and magnum rifle | 12.7 (1/2 in) | 250; raise to 400–500 if one hit reports twice | Longer ringing; sensor bonds under heavy shock |
-| Shotgun slugs | Plate's actual thickness | 250–500 | Same as full-power rifle |
-
-Set the thickness, `save`, and recalibrate on each new plate ([Step 9](Step-9-Calibrate)). The hold-off limits the rate: 4 hits per second at 250 ms, 2 at 500 ms.
-
-## 11.3 Hang the plate
+## 11.2 Hang the plate
 
 - **Angle:** face tilted 15–20° downward, to send splash into the ground. Coordinates are in the plate's own plane, so tilt doesn't affect them.
 - **Hanging:** chains or straps. Rubber-isolated hangers shorten the ringing and allow a faster re-arm.
@@ -50,7 +39,7 @@ Set the thickness, `save`, and recalibrate on each new plate ([Step 9](Step-9-Ca
 - **Antenna:** on its mast, vertical, with no steel between it and the firing line.
 - **Receiver:** on the bench or a pole at the firing line, antenna vertical and parallel to the target's.
 
-## 11.4 Signal range test
+## 11.3 Signal range test
 
 Do this before live fire, every time you set up at a new site or distance. Nobody needs to be near the plate, and the target simulates the shots itself.
 
@@ -73,7 +62,7 @@ Repeat with people standing in their usual positions. If the margin is thin:
 
 The design range is 500 m with about 40 dB of margin over open ground; 1 km is a realistic planning figure. Brush and trees cost 10–20 dB, people and vehicles 5–10 dB, and steel in the path 20 dB or more.
 
-## 11.5 Set up the web app for the plate
+## 11.4 Set up the web app for the plate
 
 ![The web app on a phone: a round plate with a 1 MOA grid, hits and group statistics](images/webapp-phone-round.png)
 
@@ -84,17 +73,17 @@ The design range is 500 m with about 40 dB of margin over open ground; 1 km is a
 
 Up to 4 devices can join. Wi-Fi range from the Heltec's small antenna is roughly 10–30 m, so keep the receiver near the bench. While on the OpenGong network, the phone has no internet. Shots are stored in each browser, up to 500, and survive reloads and receiver reboots.
 
-## 11.6 First shots
+## 11.5 First shots
 
 1. Make sure `check off` was run after calibration, so shots are solved with the full plate thickness.
 2. Paint the plate face so each hit leaves a clear mark.
 3. Fire a few rounds, one at a time, at the centre of the ring. Each should appear in the app within about a second, numbered, with the newest in red.
 4. Fire a few near the edge of the ring. These should come through without a `high_resid` flag. If they are flagged, the far sensors are missing the weak fast wave; see [Troubleshooting](Troubleshooting#shots-near-the-ring-edge-are-flagged-high_resid).
 5. **Live-fire check:** go forward when the range is cold, measure each splash mark's centre from the ring centre with a ruler, and compare with the reported x, y. Within about 5 mm is the design target; 1–3 mm is typical in simulation.
-6. Check for doubled shots. If one hit reports twice, raise the hold-off.
+6. Check for doubled shots. If one hit reports twice, the plate is still ringing when the capture re-arms: raise the hold-off with `set hold 400` or `500`, then `save`. Full-power and magnum rifle are the likeliest to need it. The hold-off limits the rate of fire the system can record: 4 hits per second at 250 ms, 2 at 500 ms.
 7. At the end of the session, check the paint marks on the pods. A pod that has moved needs its magnet screws checked and its rubber faces cleaned, and that sensor's residuals watched for drift.
 
-## 11.7 Reading the shot flags
+## 11.6 Reading the shot flags
 
 | Flag | Meaning |
 | --- | --- |
@@ -108,7 +97,7 @@ Up to 4 devices can join. Wi-Fi range from the Heltec's small antenna is roughly
 
 Flagged shots get an amber ring and a note in the app. `sim` shots draw dashed; `cal` and `no_fix` are listed but not plotted.
 
-## 11.8 Between sessions
+## 11.7 Between sessions
 
 - Recalibrate when a held-out check drifts, after re-gluing a sensor, and for every new plate.
 - Inspect the plate for cratering. Damage changes how waves travel locally.

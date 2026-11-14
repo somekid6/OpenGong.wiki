@@ -43,7 +43,7 @@ Hold the Heltec's PRG button while plugging in USB, then upload. Check the USB c
 
 ### Weak link at the range
 
-Run the [signal range test](Step-11-Range-Setup-and-First-Shots#114-signal-range-test). In order: raise the antennas, get steel out of the path between the target antenna and the firing line, stand both dipoles vertical, then move to SF9 or more power (reflash both boards). Keep 10 dB of SNR margin for fading.
+Run the [signal range test](Step-11-Range-Setup-and-First-Shots#113-signal-range-test). In order: raise the antennas, get steel out of the path between the target antenna and the firing line, stand both dipoles vertical, then move to SF9 or more power (reflash both boards). Keep 10 dB of SNR margin for fading.
 
 ### Commands typed at the receiver get no reply
 

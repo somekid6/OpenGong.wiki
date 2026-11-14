@@ -22,7 +22,7 @@ Look at the `show` output. The defaults are the 120 mm jig ring (S1–S5 on chan
 
 The default wave speed suits AR400, AR500 and AR550 alike. The grades differ in hardness, not stiffness, so sound travels through them at nearly the same speed. Leave it as is; calibration in [Step 9](Step-9-Calibrate) measures the exact value for your plate.
 
-- If your plate is not 3/8 in, set its thickness in mm: `set h 12.7` for 1/2 in, `set h 6.35` for 1/4 in., ect.
+- If your plate is not 3/8 in, set its thickness in mm: `set h 12.7` for 1/2 in, `set h 6.35` for 1/4 in, and so on. Use the plate's actual thickness; check it is rated for the rounds you will shoot in the table in [Step 11.1](Step-11-Range-Setup-and-First-Shots#111-ammunition-and-plate-rating). If you change plates later, set the new thickness and recalibrate.
 - If you changed the jig's ring size, enter the `SENSOR` lines from the OpenSCAD console, one per channel: `set s 1 -70.53 97.08` and so on.
 - Then `save`.
 

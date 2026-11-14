@@ -105,7 +105,7 @@ After [Step 9: Calibrate](Step-9-Calibrate), and with `check off` run so the tar
 2. The web app should place each tap within a few mm of 0, 0.
 3. Tap where the outer ring crosses the vertical tick at 12 o'clock. It should report about x = 0, y = +(ring radius). If it reports a large x instead, the design is rotated relative to the jig's "up".
 
-If the centre is off by a few mm, enter the offset in the web app's target setup ([Step 11.5](Step-11-Range-Setup-and-First-Shots#115-set-up-the-web-app-for-the-plate)), so the app's grid and your etched rings agree.
+If the centre is off by a few mm, enter the offset in the web app's target setup ([Step 11.4](Step-11-Range-Setup-and-First-Shots#114-set-up-the-web-app-for-the-plate)), so the app's grid and your etched rings agree.
 
 ## Safety notes
 
