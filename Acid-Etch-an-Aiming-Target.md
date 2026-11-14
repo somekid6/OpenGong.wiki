@@ -1,6 +1,6 @@
 # Acid-Etch an Aiming Target
 
-A bare or freshly painted plate gives you nothing precise to aim at, so your groups wander around a guessed centre. An etched target fixes that: a shallow pattern of rings and a centre mark, cut into the front face with ferric chloride, that lines up exactly with the sensor ring's centre. Because the lines are recessed, they hold paint and stay visible through many repaints, and the point you aim at is the same point the web app treats as 0, 0.
+A bare or freshly painted plate gives you nothing precise to aim at, so your groups wander around a guessed centre. An etched target fixes that: a shallow pattern of rings and a centre mark, cut into the front face with ferric chloride, that lines up exactly with the sensor ring's centre. Because the lines are recessed, they hold paint and stay visible through many repaints, and the point you aim at is the same point the web app treats as 0, 0. Alternatively you can leave it without paint for a more challenging to see, persistent mark.
 
 Etching is a cold chemical process. It doesn't heat the steel, so it leaves the plate's hardness alone, unlike drilling, grinding hard or welding (which you should never do to AR500).
 
