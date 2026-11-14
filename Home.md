@@ -25,4 +25,4 @@ The wiki is the step-by-step guide. The design reasoning, schematics and source 
 
 ## Safety
 
-Follow your plate maker's rating for the round you shoot. Never use steel-core or penetrator rounds. Keep all electronics and cables fully behind the plate under a steel shield. [Step 10](Step-10-Range-Setup-and-First-Shots) has the plate-rating table and range setup rules.
+Follow your plate maker's rating for the round you shoot. Never use steel-core or penetrator rounds. Keep all electronics and cables fully behind the plate under a steel shield. That shield only stops splash from your own plate, so keep the target clear of and out of line with other steel, or shield every side that faces nearby targets. [Step 10](Step-10-Range-Setup-and-First-Shots) has the plate-rating table and range setup rules.

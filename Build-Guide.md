@@ -58,6 +58,7 @@ A few conventions appear on every page, so learn them once:
 - The plate maker's rating for your round takes precedence over everything in this guide.
 - No steel-core or penetrator ammunition, ever.
 - Everything electronic, including every cable, stays fully behind the plate under a steel shield. Bullet splash sprays along the plate face.
+- The shield protects against splash from your own plate only. On a range with other steel nearby, splash from a target beside or in front of yours can come in from the side or the front and reach the back of the plate. Place the OpenGong target well clear of other steel, out of line with it, and never directly behind or beside another plate's splash zone. If you can't, shield the box and cables on every side that faces other targets.
 - Keep the LiPo off the swinging assembly; a USB power bank in its own box on a fixed post is the design.
 
 [Step 10](Step-10-Range-Setup-and-First-Shots) has the full ammunition table and range rules. Read it before you shoot.

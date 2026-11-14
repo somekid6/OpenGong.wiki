@@ -46,6 +46,7 @@ Set the thickness, `save`, and recalibrate on each new plate ([Step 8](Step-8-Ca
 - **Angle:** face tilted 15–20° downward, to send splash into the ground. Coordinates are in the plate's own plane, so tilt doesn't affect them.
 - **Hanging:** chains or straps. Rubber-isolated hangers shorten the ringing and allow a faster re-arm.
 - **Shield:** the box, cables and mast base fully behind the plate under the steel shield from [Step 9](Step-9-Enclosure-and-Mounting#97-steel-shield).
+- **Other targets nearby:** the shield only covers splash from this plate. Splash from steel beside or in front of yours can come in from the side or front and hit the box, cables or sensors. Hang the OpenGong plate well clear of other steel and out of line with it. If it has to share a line with other targets, extend the shield to cover every side that faces them.
 - **Antenna:** on its mast, vertical, with no steel between it and the firing line.
 - **Receiver:** on the bench or a pole at the firing line, antenna vertical and parallel to the target's.
 

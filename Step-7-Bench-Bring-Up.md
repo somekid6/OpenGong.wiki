@@ -6,9 +6,9 @@ For all of this, the target's serial monitor is open at 115200 baud (`pio device
 
 ## 7.1 Set the plate thickness and sensor positions
 
-Run `show`. The defaults are the 120 mm jig ring (S1–S5 on channels 1–5, S4 straight down), a wave speed of 5900 m/s and a thickness of 9.5 mm.
+Run `show`. The defaults are the 120 mm jig ring (S1–S5 on channels 1–5, S4 straight down), a wave speed of 5900 m/s and a thickness of 9.5 mm (3/8 in).
 
-- If your plate is not 3/8 in, set its thickness in mm: `set h 12.7` for 1/2 in, `set h 6.35` for 1/4 in.
+- If your plate is not 3/8 in, set its thickness in mm: `set h 12.7` for 1/2 in, `set h 6.35` for 1/4 in., ect.
 - If you changed the jig's ring size, enter the `SENSOR` lines from the OpenSCAD console, one per channel: `set s 1 -70.53 97.08` and so on.
 - Then `save`.
 
