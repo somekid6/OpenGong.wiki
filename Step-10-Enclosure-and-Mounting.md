@@ -34,6 +34,18 @@ Wire the sensors into the terminals as in [Step 7, section 7.6](Step-7-Glue-and-
 4. Keep the box inside the plate's outline as seen from the firing line, so the plate covers it from misses.
 5. Don't hang the box from the magnetic sensor covers. Their magnets are sized for a 55 g pod and will slip under a box.
 
+Two example brackets, one for a plate with a single hanger hole and one for a plate with two. Neither needs bending: a short length of square tube on each hanger bolt spaces the bracket off the steel, and the rest is straight flat bar.
+
+![A 12 in round plate with one hanger hole (left) and one with two (right), seen from the back face. The box is drawn see-through.](images/bracket_render.png)
+
+![The same two plates from the side, steel on the right. A square tube spacer on each hanger bolt holds the flat bar and the box 40 mm off the back face, and the chains rise clear on the front.](images/bracket_side.png)
+
+- **One hole: tube and strap.** The hanger bolt clamps a square tube spacer against the steel, and a straight flat bar strap against the tube. The box hangs from the strap. It can turn about its single bolt, so tighten the nut until the rubber pad grips and check after the first session that the box still hangs square.
+- **Two holes: tubes, crossbar and drop strap.** Each hanger bolt clamps its own tube spacer. A flat bar crossbar spans both tubes, and a straight drop strap bolts to its centre with two M5 bolts and carries the box. Two bolts can't turn, so the box stays square.
+- **Bolt stack**, from the back face outward: rubber pad, square tube, the flat bar with a rubber top-hat bushing in its oversize hole, rubber washer, fender washer, nyloc nut. The bolt passes through the tube, so you'll need a longer hanger bolt.
+
+Hanger holes sit in different places on every plate, and boxes differ too, so the bracket must be custom fit and this guide doesn't give exact measurements. Treat these as sketches. Measure your plate and box, then cut the tube spacers to set the box 3–5 cm off the steel and the flat bar to reach the box's mounting lugs. All the parts are at a local hardware store ([Step 2](Step-2-Parts-and-Tools#25-enclosure-and-mounting)). The parametric model, [Box Bracket/opengong_bracket.scad](https://github.com/somekid6/OpenGong/tree/main/Box%20Bracket), can help: give it your own hole positions and box size and it works out starting lengths for the tubes, bars and bolts, and shows the sensor pods so you can check the bracket clears them.
+
 ## 10.4 Fit the pods and clips
 
 Fit the pods once the sensors are glued, soldered, potted and calibrated. For each sensor:
