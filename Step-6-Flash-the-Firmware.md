@@ -95,7 +95,7 @@ Both boards must use the same LoRa settings, so if you change the band or networ
 
 ## 6.3 Build and flash
 
-**Attach each board's antenna before powering it.**
+**Attach each board's antenna before powering it.** Snap the U.FL end of its pigtail into the Heltec's small antenna socket (press straight down until it clicks), then screw the dipole onto the pigtail's SMA end. The stock spring antenna also plugs into that socket and is fine for flashing on the bench if your pigtails haven't arrived yet.
 
 Open a terminal in the `firmware` folder (see [Open a Terminal](Open-a-Terminal)) and type `dir` (Windows) or `ls` (macOS / Linux). You should see `platformio.ini` in the list. Then run:
 
@@ -114,12 +114,12 @@ If you have both boards plugged in, PlatformIO can't tell them apart and may fla
 <details>
 <summary><b>Step by step: flash both boards from the command line</b></summary>
 
-1. Screw the antenna onto the first board.
+1. Attach the antenna to the first board (pigtail into the U.FL socket, dipole onto the pigtail).
 2. Plug that board into the computer with a USB-C cable. Only one board should be plugged in at a time, so the upload can't go to the wrong one.
 3. Type `pio run -e target -t upload` and press Enter.
 4. Wait. The first build downloads the tools and takes a few minutes; later builds take well under a minute. A line reading **SUCCESS** in green at the end means the board is flashed. If you see **FAILED**, scroll up to the first red error and check the tips below.
 5. Unplug the board and put a label on it saying **TARGET**.
-6. Screw the antenna onto the second board, plug it in, type `pio run -e receiver -t upload` and press Enter.
+6. Attach the antenna to the second board, plug it in, type `pio run -e receiver -t upload` and press Enter.
 7. When it says **SUCCESS**, unplug it and label it **RECEIVER**.
 
 </details>
@@ -129,7 +129,7 @@ If you have both boards plugged in, PlatformIO can't tell them apart and may fla
 
 1. With the `firmware` folder open in VS Code, click the **PlatformIO** icon (an ant's head) on the left bar.
 2. Under **Project Tasks**, you will see two groups: **target** and **receiver**.
-3. Screw the antenna onto the first board and plug it in over USB.
+3. Attach the antenna to the first board (pigtail into the U.FL socket, dipole onto the pigtail) and plug it in over USB.
 4. Expand **target** > **General** and click **Upload**. A terminal panel opens at the bottom and shows the progress. Wait for **SUCCESS**.
 5. Unplug the board and label it **TARGET**.
 6. Antenna on the second board, plug it in, then click **receiver** > **General** > **Upload**. Wait for **SUCCESS**.

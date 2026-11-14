@@ -4,7 +4,7 @@ With the sensors wired to the board and the Heltec flashed, bring the target up 
 
 All of the checks below are typed into the target's serial monitor, so start by connecting the computer to it.
 
-1. Lay the plate on something soft so it can't rattle against the bench, and screw the antenna onto the target's Heltec. Don't power a Heltec without its antenna; transmitting into nothing can damage the radio.
+1. Lay the plate on something soft so it can't rattle against the bench, and attach the antenna to the target's Heltec (pigtail into the U.FL socket, dipole onto the pigtail). Don't power a Heltec without its antenna; transmitting into nothing can damage the radio.
 2. Plug the target's Heltec into the computer with a USB-C cable that carries data. This also powers the analog board. The Heltec's OLED should light.
 3. Power the receiver too, from a USB power bank or a second USB port, so you can check the radio link in 8.6. Keep it a few metres away.
 4. [Open a terminal](Open-a-Terminal) in the `firmware` folder, type `pio device monitor --echo` and press Enter. It picks up 115200 baud from `platformio.ini`. The window shows `Terminal on COM5` or similar.
