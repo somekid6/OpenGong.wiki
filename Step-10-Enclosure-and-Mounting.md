@@ -30,7 +30,7 @@ Wire the sensors into the terminals as in [Step 7, section 7.6](Step-7-Glue-and-
 
 ## 10.3 Hang the box
 
-1. Make a short bracket from steel or aluminium flat bar that hangs from the **same hanger bolt(s) as the chains**.
+1. Make a short bracket from steel or aluminium flat bar that hangs from the **bolt(s) through the plate's hanger holes**, where the chains attach to the plate (not the frame end). The box must swing with the plate.
 2. Fit rubber washers or bushings at the joint. Isolating the box doesn't affect timing, which comes only from the sensors bonded to the steel.
 3. Mount the box so it stands **3–5 cm off the back face** and can never touch the plate, even mid-swing.
 4. Keep the box inside the plate's outline as seen from the firing line, so the plate covers it from misses.
@@ -70,7 +70,8 @@ The jig has to sit flat on the plate, so the pods come off first:
 
 - **Antenna:** a 915 MHz dipole (868 in the EU) on a 1–2 m mast, vertical, out of the line of fire, with no steel between it and the firing line. An antenna on the box would sit behind the plate, and steel in the path costs 20 dB or more. Run flexible coax such as RG316 to the box's bulkhead SMA, with a slack loop where it crosses to the swinging part.
 - **Power bank:** in its own small weatherproof box, with a slack loop in the USB cable to the target box. A single power cable tolerates flexing far better than the sensor cables. Check that the bank doesn't switch itself off at the target's low idle current.
-- **No LiPo on the swinging assembly.** A fragment hit on a lithium pouch can start a fire.
+- **Shield the power bank from splash.** Bullet fragments spray out sideways from the plate face, and they also come off nearby targets. Put the post well to the side, behind the plate line, and put steel between the bank's box and every target it can see, not just this one. A plastic box stops nothing. If you can see the bank from the face of any steel on the range, a fragment can reach it.
+- **No LiPo on the swinging assembly.** A fragment hit on a lithium pouch can start a fire. The same holds for the bank on the post, which is why it needs its own steel shield.
 
 ## 10.7 Steel shield
 
