@@ -8,7 +8,7 @@ Most of the analog board in [Step 5](Step-5-Assemble-the-Analog-Board) is surfac
 
 **[EEVblog #186 – Soldering Tutorial Part 3 – Surface Mount](https://www.youtube.com/watch?v=b9FC9fAlfQE)** (Dave Jones, EEVblog). It covers tack and reflow for two-terminal parts, drag soldering for ICs, and fixing bridges with flux and braid. It also shows solder paste and hot air, which you don't need for this board. The video works on finer-pitch chips than OpenGong uses, so the SOIC-8s here will be easier.
 
-For a written walkthrough with photos, see SparkFun's [SMD How To](https://www.sparkfun.com/tutorials/96) series.
+For a short written walkthrough with photos, see Wayne and Layne's [Hand Soldering SMT](https://www.wayneandlayne.com/?p=453).
 
 ## What you need
 
