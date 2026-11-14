@@ -28,7 +28,7 @@ Wire the sensors into the terminals as in [Step 7, section 7.6](Step-7-Glue-and-
 
 ## 10.3 Hang the box
 
-1. Make a short bracket from steel or aluminium flat bar that hangs from the **bolt(s) through the plate's hanger holes**, where the chains attach to the plate (not the frame end). The box must swing with the plate.
+1. Make a short bracket from aluminium flat bar and square tube (steel works if you paint it) that hangs from the **bolt(s) through the plate's hanger holes**, where the chains attach to the plate (not the frame end). The box must swing with the plate.
 2. Fit rubber washers or bushings at the joint. Isolating the box doesn't affect timing, which comes only from the sensors bonded to the steel.
 3. Mount the box so it stands **3–5 cm off the back face** and can never touch the plate, even mid-swing.
 4. Keep the box inside the plate's outline as seen from the firing line, so the plate covers it from misses.

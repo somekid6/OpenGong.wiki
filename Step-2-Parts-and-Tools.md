@@ -82,11 +82,11 @@ You print these yourself in [Step 4](Step-4-Print-the-Jig-and-Covers).
 | M3 standoffs and screws for the analog board | 4 sets | The board has four M3 holes. | $2 |
 | Small weatherproof box for the power bank | 1 | | $5–10 |
 | **Box bracket parts.** The bracket hangs the box from the plate's hanger bolts ([Step 10](Step-10-Enclosure-and-Mounting#103-hang-the-box)). It must be custom fit to your plate and box, so this guide doesn't give exact lengths or sizes. Measure your plate and cut the parts to suit. All of them are at a local hardware store. | | | |
-| Square tube, steel or aluminium, about 25 mm (1 in) | 1 short length | Cut into one spacer per hanger bolt. The spacer length sets how far the box stands off the plate. | $5 |
-| Flat bar, steel or aluminium, about 25 mm (1 in) wide, 3–5 mm (1/8–3/16 in) thick | 1 length | The strap the box hangs from, plus a crossbar for a plate with two hanger holes. | $5–10 |
+| Square tube, **aluminium**, about 25 mm (1 in), 1.6 mm (1/16 in) wall or thicker | 1 short length | Cut into one spacer per hanger bolt. The spacer length sets how far the box stands off the plate. | $5 |
+| Flat bar, **aluminium**, about 25 mm (1 in) wide, 5–6 mm (3/16–1/4 in) thick, 6061 if the store has it | 1 length | The strap the box hangs from, plus a crossbar for a plate with two hanger holes. Aluminium won't rust, cuts with a hacksaw, drills easily, and its low weight keeps the plate hanging closer to vertical. Don't go thinner than 3/16 in: thin aluminium can crack at the holes after many hits. Steel works too (1/8 in is thick enough), but paint or galvanize it, including the cut ends and holes, or it rusts. | $5–10 |
 | Hanger bolts with nyloc nuts and fender washers | 1 per hanger hole | Same diameter as the plate's own bolts but longer, since they now pass through the spacer and the bar. | $3 |
 | Rubber pads, rubber washers and top-hat rubber bushings | 1 set per hanger hole | Isolate the bracket from the plate and the bolt. Cut pads from rubber sheet if you can't buy them. | $5 |
-| Small bolts and nyloc nuts, M4–M5 (#8–#10) | 2–4 | Two to hang the box by its mounting lugs, plus two to join the drop strap to the crossbar on a two-hole plate. | $2 |
+| Small bolts and nyloc nuts, M4–M5 (#8–#10), **zinc-plated or stainless** | 2–4 | Two to hang the box by its mounting lugs, plus two to join the drop strap to the crossbar on a two-hole plate. These are the only metal touching the aluminium; a nylon washer or a dab of grease under each head slows corrosion where the two metals meet. | $2 |
 | Steel shield, such as 1/4 in steel angle | | Covers the box from bullet splash. | varies |
 | Mast or pole for the target antenna, 1–2 m | 1 | Plus a 2–3 m pole at the firing line if you want more range. | varies |
 | Conformal coating spray, hot glue or RTV, foam padding | | Shock-proofing the boards in the box. | $10 |
