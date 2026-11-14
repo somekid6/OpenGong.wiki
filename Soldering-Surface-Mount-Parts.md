@@ -14,7 +14,7 @@ For a short written walkthrough with photos, see Wayne and Layne's [Hand Solderi
 
 | Item | Notes |
 | --- | --- |
-| Temperature-controlled iron with a fine tip | A small chisel tip (1–2 mm) is easier than a needle point. It holds more heat and suits drag soldering. About 330–350 °C for leaded solder, 350–370 °C for lead-free. |
+| Temperature-controlled iron with a fine tip | A small chisel tip (1–2 mm) is easier than a needle point. It holds more heat and suits drag soldering. About 330–350 °C for leaded solder, 350–370 °C for lead-free. The [Pinecil](https://pine64.org/devices/pinecil/) is an inexpensive option that works well. It runs from a USB-C PD power supply. Buy it from the PINE64 store or an authorised reseller, because counterfeits are common. |
 | Flux | A no-clean flux pen or tacky flux in a syringe. **This matters more than anything else on the list.** Solder flows where the flux is. |
 | 0.5 mm solder | Leaded (63/37 or 60/40) is the most forgiving. |
 | Fine tweezers | Straight or curved, ESD-safe if you have them |
