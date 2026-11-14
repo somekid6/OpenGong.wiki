@@ -30,7 +30,12 @@ Taps land on the **back face**, the same face as the sensors, so the fit uses ze
 2. Seat the jig exactly as in [Step 7](Step-7-Glue-and-Wire-the-Sensors#74-seat-the-jig-and-prepare-the-plate): into the corner on a rectangular plate, or hooked and aligned to the rim mark on a round plate.
 3. Power the target. If you are calibrating from the firing line, power the receiver too and join its Wi-Fi.
 
-## 9.3 From the serial console
+## 9.3 Run the calibration
+
+You can run the calibration in either of two ways. Both send the same commands to the target. Expand the one you'll use.
+
+<details>
+<summary><strong>Option A: From the serial console</strong></summary>
 
 Type these into the target's serial monitor, or into the receiver's, which relays them over LoRa:
 
@@ -64,7 +69,10 @@ After `cal fit`, read the output:
 
 Variants: `cal fit fixv` fits only the delays and keeps the current wave speed. If you calibrate on the front face for some reason, use `cal start front`.
 
-## 9.4 From a phone
+</details>
+
+<details>
+<summary><strong>Option B: From a phone</strong></summary>
 
 ![The calibration wizard on guide P2, with the jig drawn as seen from behind the plate](images/webapp-phone-calibration-tap.png)
 
@@ -75,11 +83,13 @@ Variants: `cal fit fixv` fits only the delays and keeps the current wave speed. 
 5. Apply the fit, then tap each square guide H1, H2 and H4 to check it. Aim for a mean error under 2 mm.
 6. Save the values on the target, or discard them to go back to the saved ones.
 
-The wizard sends the same commands as section 9.3. Commands over LoRa aren't acknowledged, so if the page reports no reply, resend; the wizard never resends `cal undo` by itself. The wizard uses the default jig's guide names, so a modified ring still needs the console with numeric coordinates.
+The wizard sends the same commands as Option A. Commands over LoRa aren't acknowledged, so if the page reports no reply, resend; the wizard never resends `cal undo` by itself. The wizard uses the default jig's guide names, so a modified ring still needs the console with numeric coordinates.
 
 **Edit values by hand**, in the same panel, sets the wave speed, thickness, aim point, delays and sensor positions directly.
 
-## 9.5 After calibrating
+</details>
+
+## 9.4 After calibrating
 
 - `save` (or the wizard's save) if you haven't.
 - Lift the jig off.
