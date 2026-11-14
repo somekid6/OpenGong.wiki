@@ -1,8 +1,8 @@
-# Step 4: Assemble the Analog Board
+# Step 5: Assemble the Analog Board
 
-Solder the parts onto the bare board from [Step 2](Step-2-Order-the-Analog-Board), then check it before the Heltec goes in. Keep the [assembly drawing](https://github.com/somekid6/OpenGong/blob/main/hardware/analog-board/docs/opengong-analog-assembly.pdf) and [schematic](https://github.com/somekid6/OpenGong/blob/main/hardware/analog-board/docs/opengong-analog-schematic.pdf) open.
+Solder the parts onto the bare board from [Step 3](Step-3-Order-the-Analog-Board), then check it before the Heltec goes in. Keep the [assembly drawing](https://github.com/somekid6/OpenGong/blob/main/hardware/analog-board/docs/opengong-analog-assembly.pdf) and [schematic](https://github.com/somekid6/OpenGong/blob/main/hardware/analog-board/docs/opengong-analog-schematic.pdf) open.
 
-## 4.1 What the board does
+## 5.1 What the board does
 
 Each of the five channels is the same circuit: a clamp to protect the inputs from the 100 V spikes a piezo can produce, a 48 kHz high-pass filter that removes plate bending and rattle, a ×10 amplifier biased at mid-rail (VMID, 1.65 V), and a comparator that fires when the amplified signal rises past the threshold VTH. The comparator output is the TRIG line that goes to one of the Heltec's hardware capture pins. One VMID and one VTH serve all five channels; VTH is set with the trimmer RV1.
 
@@ -10,7 +10,7 @@ Each of the five channels is the same circuit: a clamp to protect the inputs fro
 
 The [wiring diagram](https://github.com/somekid6/OpenGong/blob/main/docs/Wiring-Diagram.md) has the full circuit description if you want it.
 
-## 4.2 Reference designators
+## 5.2 Reference designators
 
 The board carries five copies of each channel part, numbered by channel. For channel *n*:
 
@@ -39,7 +39,7 @@ For example, R35 is channel 3's feedback resistor. Shared parts:
 | J7, J8 | 1×18 sockets | Heltec. J8 carries TRIG1–5 and 3V3; J7 only GND. |
 | TP1–TP9 | Bare pads | Test points: AMP1–AMP5, VMID, VTH, +3V3A, GND |
 
-## 4.3 Soldering order
+## 5.3 Soldering order
 
 Use a fine-tip iron, flux and 0.5 mm solder. Fit the low parts first so the board sits flat:
 
@@ -52,7 +52,7 @@ Use a fine-tip iron, flux and 0.5 mm solder. Fit the low parts first so the boar
 
 Inspect every SOIC pin under magnification for bridges, and reflow any dull joints.
 
-## 4.4 Check before fitting the Heltec
+## 5.4 Check before fitting the Heltec
 
 Do this with the Heltec **out** of its sockets:
 
@@ -60,7 +60,7 @@ Do this with the Heltec **out** of its sockets:
 2. Check that each screw terminal's signal pin is not shorted to GND.
 3. Check that VMID (TP6) and VTH (TP7) are not shorted to either rail.
 
-## 4.5 First power-up
+## 5.5 First power-up
 
 1. **Attach the LoRa antenna before powering.** Transmitting into an open U.FL connector can damage the radio.
 2. Plug in the Heltec, OLED up, USB-C toward the board edge.
@@ -73,11 +73,11 @@ Do this with the Heltec **out** of its sockets:
 | TP6 (VMID) | about 1.65 V |
 | TP7 (VTH) | adjustable with RV1 across roughly 0–3.3 V |
 
-5. Turn RV1 until VTH sits **a little above VMID**, for example 1.8–1.9 V. The amplifiers rest at VMID, and the comparators fire when an amplifier output rises past VTH. Setting VTH below VMID would leave every comparator firing all the time. You will fine-tune this with the firmware's noise counter in [Step 7](Step-7-Bench-Bring-Up).
+5. Turn RV1 until VTH sits **a little above VMID**, for example 1.8–1.9 V. The amplifiers rest at VMID, and the comparators fire when an amplifier output rises past VTH. Setting VTH below VMID would leave every comparator firing all the time. You will fine-tune this with the firmware's noise counter in [Step 8](Step-8-Bench-Bring-Up).
 
 If anything measures wrong, unplug and recheck the ICs' orientation and the parts around the VMID divider and the supply filter.
 
-## 4.6 Notes
+## 5.6 Notes
 
 - **The Heltec's 3V3 pin feeds the analog rail** through FB1. The board does not use the switched `Ve` pin.
 - **GPIO48 is left unconnected** on purpose. The firmware uses it internally to synchronise the two capture timers.
@@ -85,4 +85,4 @@ If anything measures wrong, unplug and recheck the ICs' orientation and the part
 
 ## Next
 
-[Step 5: Flash the Firmware](Step-5-Flash-the-Firmware).
+[Step 6: Flash the Firmware](Step-6-Flash-the-Firmware).

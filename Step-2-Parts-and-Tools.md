@@ -1,23 +1,23 @@
-# Step 1: Parts and Tools
+# Step 2: Parts and Tools
 
 Everything to order before you start. The lists below merge the bills of materials from the [system design](https://github.com/somekid6/OpenGong/blob/main/docs/System-Design.md#12-bill-of-materials-approximate), the [analog board](https://github.com/somekid6/OpenGong/blob/main/hardware/analog-board/fab/opengong-analog-bom.csv) and the [sensor covers](https://github.com/somekid6/OpenGong/blob/main/Sensor%20Cover/README.md#what-to-buy). Prices are rough US figures.
 
-Order the long-lead items first: the Heltec boards, the pot magnets and the PCB ([Step 2](Step-2-Order-the-Analog-Board)).
+Order the long-lead items first: the Heltec boards, the pot magnets and the PCB ([Step 3](Step-3-Order-the-Analog-Board)).
 
-## 1.1 Electronics modules and radio
+## 2.1 Electronics modules and radio
 
 | Item | Qty | Notes | ~Cost |
 | --- | --- | --- | --- |
-| Heltec WiFi LoRa 32 **V3** | 2 | ESP32-S3 + SX1262 + OLED. One is the target, one the receiver. V3.0, V3.1 and V3.2 all work; a V3.2 needs a one-line firmware change for the battery reading ([Step 5](Step-5-Flash-the-Firmware)). | $40 |
+| Heltec WiFi LoRa 32 **V3** | 2 | ESP32-S3 + SX1262 + OLED. One is the target, one the receiver. V3.0, V3.1 and V3.2 all work; a V3.2 needs a one-line firmware change for the battery reading ([Step 6](Step-6-Flash-the-Firmware)). | $40 |
 | 915 MHz dipole antenna (868 MHz in the EU) | 2 | Replace the stock stub antennas. One per board. | $10 |
 | U.FL to SMA bulkhead pigtail | 1 | Antenna feed through the target enclosure wall. | $3 |
 | Flexible coax, RG316 or similar, with SMA ends | 1 run | From the box to the antenna mast, long enough for a slack loop. | $5–10 |
 | USB power bank | 1 | Must supply at least 600 mA and **must not auto-shutoff** at low current. Many banks switch off when the load drops below 50–100 mA; check yours before you rely on it. | $0–20 |
 | USB-C cable | 2 | One to power the target, one for the receiver and for flashing. | |
 
-## 1.2 Analog board parts
+## 2.2 Analog board parts
 
-The analog board is the only custom PCB. These are the parts that go on it; the bare board itself is ordered in [Step 2](Step-2-Order-the-Analog-Board).
+The analog board is the only custom PCB. These are the parts that go on it; the bare board itself is ordered in [Step 3](Step-3-Order-the-Analog-Board).
 
 | Qty | Part | Reference designators | Suggested part |
 | --- | --- | --- | --- |
@@ -41,7 +41,7 @@ The analog board is the only custom PCB. These are the parts that go on it; the 
 
 Buy a few spares of every passive; 0805 parts are cheap and easy to lose. Expect about $15–25 for the lot, with the op-amps and comparators making up most of it.
 
-## 1.3 Sensors and cable
+## 2.3 Sensors and cable
 
 | Item | Qty | Notes | ~Cost |
 | --- | --- | --- | --- |
@@ -51,9 +51,9 @@ Buy a few spares of every passive; 0805 parts are cheap and easy to lose. Expect
 | Neutral-cure silicone (RTV) | 1 | For potting the solder joints on each disc. | $5 |
 | Isopropyl alcohol, 400–600 grit sandpaper | | Surface prep for plate and discs. | |
 
-## 1.4 Printed parts and their hardware
+## 2.4 Printed parts and their hardware
 
-You print these yourself in [Step 3](Step-3-Print-the-Jig-and-Covers).
+You print these yourself in [Step 4](Step-4-Print-the-Jig-and-Covers).
 
 | Item | Qty | Notes | ~Cost |
 | --- | --- | --- | --- |
@@ -64,7 +64,7 @@ You print these yourself in [Step 3](Step-3-Print-the-Jig-and-Covers).
 | Blue (medium) threadlocker | 1 | Not needed with nyloc nuts. | $5 |
 | Cable ties, 2.5–3.6 mm wide, black UV-resistant | 20 | 1 per pod, 2 per clip, plus spares for after each calibration. | $3 |
 
-## 1.5 Enclosure and mounting
+## 2.5 Enclosure and mounting
 
 | Item | Qty | Notes | ~Cost |
 | --- | --- | --- | --- |
@@ -79,15 +79,15 @@ You print these yourself in [Step 3](Step-3-Print-the-Jig-and-Covers).
 | Mast or pole for the target antenna, 1–2 m | 1 | Plus a 2–3 m pole at the firing line if you want more range. | varies |
 | Conformal coating spray, hot glue or RTV, foam padding | | Shock-proofing the boards in the box. | $10 |
 
-## 1.6 The plate
+## 2.6 The plate
 
 A plate rated by its maker for the rounds you shoot. The default jig fits a **12 × 12 in rectangular** plate or a **12 in round** plate. Other rectangles need only a small change in the jig model. The 12 in round plate is the smallest round plate the default sensor ring fits.
 
-Plate thickness matters to the solver and to safety. 3/8 in (9.5 mm) AR500 is the reference case for handgun and 5.56; full-power rifle needs 1/2 in. [Step 10](Step-10-Range-Setup-and-First-Shots) has the table. You enter the thickness in firmware in [Step 7](Step-7-Bench-Bring-Up).
+Plate thickness matters to the solver and to safety. 3/8 in (9.5 mm) AR500 is the reference case for handgun and 5.56; full-power rifle needs 1/2 in. [Step 11](Step-11-Range-Setup-and-First-Shots) has the table. You enter the thickness in firmware in [Step 8](Step-8-Bench-Bring-Up).
 
-Also useful: a scrap AR500 offcut for the optional bench test in [Step 6](Step-6-Glue-and-Wire-the-Sensors).
+Also useful: a scrap AR500 offcut for the optional bench test in [Step 7](Step-7-Glue-and-Wire-the-Sensors).
 
-## 1.7 Tools
+## 2.7 Tools
 
 | Tool | Needed for |
 | --- | --- |
@@ -103,4 +103,4 @@ Also useful: a scrap AR500 offcut for the optional bench test in [Step 6](Step-6
 
 ## Next
 
-While you wait for parts: [Step 2: Order the Analog Board](Step-2-Order-the-Analog-Board) and [Step 3: Print the Jig and Covers](Step-3-Print-the-Jig-and-Covers).
+While you wait for parts: [Step 3: Order the Analog Board](Step-3-Order-the-Analog-Board) and [Step 4: Print the Jig and Covers](Step-4-Print-the-Jig-and-Covers).

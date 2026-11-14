@@ -1,4 +1,4 @@
-# Step 3: Print the Jig and Covers
+# Step 4: Print the Jig and Covers
 
 Two OpenSCAD models produce every printed part:
 
@@ -9,11 +9,11 @@ Both models are parametric. Before printing anything, you set a handful of value
 
 ![The jig on a 12 in round plate (left) and a 12 × 12 in rectangular plate (right), seen from the back face](images/jig_render.png)
 
-## 3.1 Install OpenSCAD and open the models
+## 4.1 Install OpenSCAD and open the models
 
 Install [OpenSCAD](https://openscad.org/) (free). Open each `.scad` file and use **Window → Customizer** to change parameters, or edit the values at the top of the file. Press **F5** to preview and read the **console**: both models print the numbers you need and a `WARNING` line if a part won't fit. Don't print until all warnings are gone.
 
-## 3.2 Measure your parts
+## 4.2 Measure your parts
 
 | Measurement | Jig parameter | Cover parameter |
 | --- | --- | --- |
@@ -21,9 +21,9 @@ Install [OpenSCAD](https://openscad.org/) (free). Open each `.scad` file and use
 | Nose diameter of your automatic centre punch | `guide_d` (default 8). The bore prints at exactly this size; add about 0.2 mm if your printer prints holes tight. | |
 | Sensor cable outside diameter | | `cable_d` (default 4.5). The clamp groove prints 0.2 mm narrower so the cable snaps in. |
 | Pot magnet diameter and height, rubber included, stud excluded | | `mag_d` (22), `mag_h` (6) |
-| Room needed around and above a potted disc, including leads and silicone | | `pot_clear` (6), `pot_h` (10). The cap must clear everything by at least 1 mm. Measure after potting a test disc, or leave the defaults and check the clearance when you fit the pods in [Step 9](Step-9-Enclosure-and-Mounting). |
+| Room needed around and above a potted disc, including leads and silicone | | `pot_clear` (6), `pot_h` (10). The cap must clear everything by at least 1 mm. Measure after potting a test disc, or leave the defaults and check the clearance when you fit the pods in [Step 10](Step-10-Enclosure-and-Mounting). |
 
-## 3.3 Set the jig for your plate
+## 4.3 Set the jig for your plate
 
 | Parameter | Default | Set it to |
 | --- | --- | --- |
@@ -36,7 +36,7 @@ Leave `ring_r` at 120 unless you know you need a different sensor ring. Changing
 
 Press F5 and read the console. Note the `SENSOR S1 … S5` and `PUNCH` lines: they are the front-view coordinates you will give the firmware. With the defaults they match the firmware's own defaults, so nothing needs changing.
 
-## 3.4 Export the STL files
+## 4.4 Export the STL files
 
 To export from the OpenSCAD GUI, set `part` (and `segment_index` for the ring segments) in the Customizer, render with **F6**, then export with **F7**. Repeat for each part.
 
@@ -76,7 +76,7 @@ openscad -o clip.stl -D 'part="clip"' $S
 
 Don't print the `assembly` parts; they are previews only.
 
-## 3.5 Print
+## 4.5 Print
 
 1. **Test bar first.** Print the 200 mm `test_bar`, measure its length with calipers, and set the XY scale of every jig and cover part in your slicer to 200 ÷ measured length. A bar measuring 199.4 mm needs a scale of 100.3 %. If you print in more than one material, print a bar in each and scale each part from its own bar.
 2. **Material: PETG** for everything. It stays springy and tough, so the round-plate flex hook keeps its preload, the puzzle joints flex as they press together, and the punch guides don't crack. It also holds its shape to about 75 °C on a plate left in the sun. PLA is acceptable for the jig of a rectangular plate kept out of heat, but not for `round_top_flex` and not for the pods, which sit on hot steel under screw clamping load. Avoid TPU and silk PLA.
@@ -86,7 +86,7 @@ Don't print the `assembly` parts; they are previews only.
 
 ![Details: a sensor pocket with its three locating ribs, a ring puzzle joint, and the top flex hook](images/jig_details.png)
 
-## 3.6 Assemble the jig
+## 4.6 Assemble the jig
 
 1. Lay the five segments flat on a table or glass sheet, S1 to S5 in order, with S1's "up" arrow pointing up.
 2. Press each ring joint together. Each segment has a knob at one end and a socket at the other.
@@ -98,7 +98,7 @@ Don't print the `assembly` parts; they are previews only.
 
 Keep the jig after gluing. It goes back on the plate for every calibration.
 
-## 3.7 Fit the magnets to the pods and clips
+## 4.7 Fit the magnets to the pods and clips
 
 ![Left: a pod on the plate with its two magnets and the cable leaving the clamp. Middle: the pod's underside. Right: a cable clip carrying three cables.](images/cover_details.png)
 
@@ -109,8 +109,8 @@ Each pod takes two pot magnets and each clip one. Seat each magnet in its recess
 - **Threadlocker:** a small drop of blue threadlocker on any screw or plain nut. Keep it off the plastic, since threadlocker can crack some plastics.
 - **Tightness:** snug, not hard. The threadlocker or nyloc stops it working loose; extra torque only crushes the plastic.
 
-Set the finished pods aside. They go on the plate only after the sensors are glued, soldered, potted and calibrated ([Step 9](Step-9-Enclosure-and-Mounting)).
+Set the finished pods aside. They go on the plate only after the sensors are glued, soldered, potted and calibrated ([Step 10](Step-10-Enclosure-and-Mounting)).
 
 ## Next
 
-[Step 4: Assemble the Analog Board](Step-4-Assemble-the-Analog-Board), once the boards and parts arrive.
+[Step 5: Assemble the Analog Board](Step-5-Assemble-the-Analog-Board), once the boards and parts arrive.

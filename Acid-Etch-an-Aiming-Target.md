@@ -23,7 +23,7 @@ Etching is a cold chemical process. It doesn't heat the steel, so it leaves the 
 
 ## 1. Choose when to do it
 
-**Best: before [Step 6](Step-6-Glue-and-Wire-the-Sensors).** The plate is bare, nothing can be damaged, and you can flip it freely.
+**Best: before [Step 7](Step-7-Glue-and-Wire-the-Sensors).** The plate is bare, nothing can be damaged, and you can flip it freely.
 
 **After the sensors are glued:** still possible, since the etch goes on the front face and the sensors are on the back. Take the electronics box and pods off, lay the plate face up on blocks so the sensors and leads hang clear, and keep every drop of etchant away from the back face. The piezo discs, solder joints and cables won't survive a splash. Don't re-seat or knock the jig-placed sensors while you work.
 
@@ -33,7 +33,7 @@ The firmware reports every hit relative to the **centre of the sensor ring** (ca
 
 **Round plate.** The jig's hooks centre the ring on the plate, so the ring centre is the centre of the plate. Find it with a centre-finding square, or by measuring two diameters at right angles.
 
-**Rectangular plate.** The ring centre sits `rect_center_from_bottom` from the bottom edge and `rect_center_from_side` from the edge that took the side stop ([Step 3](Step-3-Print-the-Jig-and-Covers) parameters; 152.4 mm by default, which is the centre of a 12 × 12 in plate). Measure from the **same physical edges** on the front face. Seen from the front, the side-stop edge is on the opposite side to where it was when you looked at the back, so mark that edge with a paint pen before you turn the plate over.
+**Rectangular plate.** The ring centre sits `rect_center_from_bottom` from the bottom edge and `rect_center_from_side` from the edge that took the side stop ([Step 4](Step-4-Print-the-Jig-and-Covers) parameters; 152.4 mm by default, which is the centre of a 12 × 12 in plate). Measure from the **same physical edges** on the front face. Seen from the front, the side-stop edge is on the opposite side to where it was when you looked at the back, so mark that edge with a paint pen before you turn the plate over.
 
 **"Up" matters too.** The jig's S1 arrow points to the top of the plate as it hangs. Etch with the same edge at the top, so a vertical line in your design matches the app's vertical axis.
 
@@ -59,7 +59,7 @@ Remember the stencil is a **mask**: the vinyl stays where you want bare, unetche
 2. Sand the area to bright, even metal, finishing with 400 grit. Mill scale and rust resist the etchant and give patchy lines, so get all of it off.
 3. Wipe with isopropyl alcohol and let it dry. Don't touch the cleaned area with bare fingers.
 
-As in Step 6, bare AR500 starts to oxidise within hours, so **etch the same day you sand.**
+As in Step 7, bare AR500 starts to oxidise within hours, so **etch the same day you sand.**
 
 ## 5. Apply the stencil
 
@@ -99,20 +99,20 @@ For a shooting session, paint the face with a **thin** coat of target paint. The
 
 ## 9. Check it against the target
 
-After [Step 8: Calibrate](Step-8-Calibrate), and with `check off` run so the target is solving live shots:
+After [Step 9: Calibrate](Step-9-Calibrate), and with `check off` run so the target is solving live shots:
 
 1. Tap the etched centre dot squarely with the automatic centre punch, 3–5 times.
 2. The web app should place each tap within a few mm of 0, 0.
 3. Tap where the outer ring crosses the vertical tick at 12 o'clock. It should report about x = 0, y = +(ring radius). If it reports a large x instead, the design is rotated relative to the jig's "up".
 
-If the centre is off by a few mm, enter the offset in the web app's target setup ([Step 10.5](Step-10-Range-Setup-and-First-Shots#105-set-up-the-web-app-for-the-plate)), so the app's grid and your etched rings agree.
+If the centre is off by a few mm, enter the offset in the web app's target setup ([Step 11.5](Step-11-Range-Setup-and-First-Shots#115-set-up-the-web-app-for-the-plate)), so the app's grid and your etched rings agree.
 
 ## Safety notes
 
 - Ferric chloride is corrosive to skin and eyes. Wear gloves and glasses, and rinse any splash with plenty of water.
 - Keep etchant, rinse water and sludge away from children, pets, drains and the plate's electronics.
 - An etched line is a tiny groove. Keep the etch shallow and the lines narrow, and don't etch large solid areas. If your plate maker says not to mark the face, follow their advice.
-- Etching doesn't change the plate's ammunition rating. Keep following the plate-rating table in [Step 10](Step-10-Range-Setup-and-First-Shots).
+- Etching doesn't change the plate's ammunition rating. Keep following the plate-rating table in [Step 11](Step-11-Range-Setup-and-First-Shots).
 
 ## Back to
 

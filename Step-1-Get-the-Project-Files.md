@@ -1,0 +1,85 @@
+# Step 1: Get the Project Files
+
+Several build steps need files from the [OpenGong repository](https://github.com/somekid6/OpenGong): the board files ([Step 3](Step-3-Order-the-Analog-Board)), the 3D-print models ([Step 4](Step-4-Print-the-Jig-and-Covers)) and the firmware ([Step 6](Step-6-Flash-the-Firmware)). Get a copy onto your computer before you start. There are two ways:
+
+- **Download a ZIP** (Option 1). Nothing to install. To get updates later, you download it again.
+- **Clone with Git** (Option 2). A one-time install, after which one command pulls in any later changes.
+
+Either works. If you are unsure, download the ZIP.
+
+## Option 1 Download a ZIP
+
+1. Go to the [OpenGong repository](https://github.com/somekid6/OpenGong).
+2. Click the green **Code** button, then **Download ZIP**.
+3. Unzip it somewhere easy to find, such as your Documents folder. You get a folder called `OpenGong-main`.
+
+To get updates later, download the ZIP again.
+
+## Option 2.1 Install Git
+
+Git is a free tool that copies the repository to your computer and can pull in later changes with one command. Skip this section if you downloaded the ZIP.
+
+<details>
+<summary><b>Install Git on Windows</b></summary>
+
+1. Go to [git-scm.com/download/win](https://git-scm.com/download/win). The download starts on its own; if it doesn't, click **Click here to download**.
+2. Run the installer. It asks a lot of questions; the default answer is fine for every one, so keep clicking **Next**, then **Install**.
+3. When it finishes, open the Start menu and search for **Git Bash**. This is the terminal window you will type the commands into.
+4. Check it works by typing `git --version` and pressing Enter. You should see something like `git version 2.47.0`.
+
+If you are comfortable with PowerShell, `winget install --id Git.Git -e` does the same install in one line. Close and reopen PowerShell afterwards so it can find `git`.
+
+</details>
+
+<details>
+<summary><b>Install Git on macOS</b></summary>
+
+1. Open **Terminal**: press <kbd>Cmd</kbd>+<kbd>Space</kbd>, type `Terminal` and press Enter.
+2. Type `git --version` and press Enter.
+3. If Git is not installed yet, a window pops up offering to install the **command line developer tools**. Click **Install**, accept the licence and wait a few minutes.
+4. Run `git --version` again. You should see something like `git version 2.39.5`.
+
+If you already use [Homebrew](https://brew.sh), `brew install git` works too.
+
+</details>
+
+<details>
+<summary><b>Install Git on Linux</b></summary>
+
+Many distributions already include Git. Open a terminal and type `git --version`. If you get a version number, skip ahead. Otherwise install it with your package manager:
+
+- Debian / Ubuntu / Linux Mint: `sudo apt update && sudo apt install git`
+- Fedora: `sudo dnf install git`
+- Arch / Manjaro: `sudo pacman -S git`
+
+Type your password when asked (nothing appears on screen as you type; that is normal), then run `git --version` again to check.
+
+</details>
+
+## Option 2.2 Clone the repository
+
+1. Open your terminal: **Git Bash** on Windows, **Terminal** on macOS or Linux.
+2. Move into the folder you want the project in. For your Documents folder, type:
+   ```
+   cd ~/Documents
+   ```
+3. Copy the repository:
+   ```
+   git clone https://github.com/somekid6/OpenGong.git
+   ```
+   You will see a few lines of progress. When it finishes you have a folder called `OpenGong` inside Documents, holding everything in the repository.
+4. To get the latest changes later, go into that folder and pull them:
+   ```
+   cd ~/Documents/OpenGong
+   git pull
+   ```
+
+> [!TIP]
+> Prefer clicking to typing? [GitHub Desktop](https://desktop.github.com/) (Windows and macOS) installs Git for you. Choose **File > Clone repository > URL**, paste `https://github.com/somekid6/OpenGong.git` and click **Clone**. Use **Fetch origin** and then **Pull origin** to update.
+
+> [!NOTE]
+> The guide calls the top-level folder `OpenGong`. If you downloaded the ZIP, yours is called `OpenGong-main`; everything inside it is the same.
+
+## Next
+
+[Step 2: Parts and Tools](Step-2-Parts-and-Tools).

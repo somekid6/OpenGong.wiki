@@ -1,11 +1,11 @@
-# Step 10: Range Setup and First Shots
+# Step 11: Range Setup and First Shots
 
 Set the target up at the range, prove the radio link before anyone shoots, then fire the first group and compare the reported hits to the marks on the plate.
 
 > [!WARNING]
-> Read section 10.1 before shooting. The plate maker's rating takes precedence over anything in this guide. OpenGong's conclusions about ammunition follow from the design and have not yet been checked with live fire.
+> Read section 11.1 before shooting. The plate maker's rating takes precedence over anything in this guide. OpenGong's conclusions about ammunition follow from the design and have not yet been checked with live fire.
 
-## 10.1 Ammunition and plate rating
+## 11.1 Ammunition and plate rating
 
 The system works with any single-projectile round the plate is rated for. It times the stress wave an impact sends through the steel, and that works the same way for every cartridge. The calibration taps come from a hand centre punch, which hits far softer than any bullet, so if the taps register on every channel, bullets will too.
 
@@ -30,7 +30,7 @@ Rules that apply to every round:
 
 Rounds that don't work: **buckshot and birdshot**, because many pellets arrive within microseconds of each other and different sensors trigger on different pellets. Also **two hits within one hold-off** (250 ms by default), from two shooters on one plate or automatic fire; only the first is recorded.
 
-## 10.2 Firmware settings per round
+## 11.2 Firmware settings per round
 
 | Round | Plate thickness (`set h`) | Hold-off (`set hold`) | What to watch |
 | --- | --- | --- | --- |
@@ -39,18 +39,18 @@ Rounds that don't work: **buckshot and birdshot**, because many pellets arrive w
 | Full-power and magnum rifle | 12.7 (1/2 in) | 250; raise to 400–500 if one hit reports twice | Longer ringing; sensor bonds under heavy shock |
 | Shotgun slugs | Plate's actual thickness | 250–500 | Same as full-power rifle |
 
-Set the thickness, `save`, and recalibrate on each new plate ([Step 8](Step-8-Calibrate)). The hold-off limits the rate: 4 hits per second at 250 ms, 2 at 500 ms.
+Set the thickness, `save`, and recalibrate on each new plate ([Step 9](Step-9-Calibrate)). The hold-off limits the rate: 4 hits per second at 250 ms, 2 at 500 ms.
 
-## 10.3 Hang the plate
+## 11.3 Hang the plate
 
 - **Angle:** face tilted 15–20° downward, to send splash into the ground. Coordinates are in the plate's own plane, so tilt doesn't affect them.
 - **Hanging:** chains or straps. Rubber-isolated hangers shorten the ringing and allow a faster re-arm.
-- **Shield:** the box, cables and mast base fully behind the plate under the steel shield from [Step 9](Step-9-Enclosure-and-Mounting#97-steel-shield).
+- **Shield:** the box, cables and mast base fully behind the plate under the steel shield from [Step 10](Step-10-Enclosure-and-Mounting#107-steel-shield).
 - **Other targets nearby:** the shield only covers splash from this plate. Splash from steel beside or in front of yours can come in from the side or front and hit the box, cables or sensors. Hang the OpenGong plate well clear of other steel and out of line with it. If it has to share a line with other targets, extend the shield to cover every side that faces them.
 - **Antenna:** on its mast, vertical, with no steel between it and the firing line.
 - **Receiver:** on the bench or a pole at the firing line, antenna vertical and parallel to the target's.
 
-## 10.4 Signal range test
+## 11.4 Signal range test
 
 Do this before live fire, every time you set up at a new site or distance. Nobody needs to be near the plate, and the target simulates the shots itself.
 
@@ -73,7 +73,7 @@ Repeat with people standing in their usual positions. If the margin is thin:
 
 The design range is 500 m with about 40 dB of margin over open ground; 1 km is a realistic planning figure. Brush and trees cost 10–20 dB, people and vehicles 5–10 dB, and steel in the path 20 dB or more.
 
-## 10.5 Set up the web app for the plate
+## 11.5 Set up the web app for the plate
 
 ![The web app on a phone: a round plate with a 1 MOA grid, hits and group statistics](images/webapp-phone-round.png)
 
@@ -84,7 +84,7 @@ The design range is 500 m with about 40 dB of margin over open ground; 1 km is a
 
 Up to 4 devices can join. Wi-Fi range from the Heltec's small antenna is roughly 10–30 m, so keep the receiver near the bench. While on the OpenGong network, the phone has no internet. Shots are stored in each browser, up to 500, and survive reloads and receiver reboots.
 
-## 10.6 First shots
+## 11.6 First shots
 
 1. Make sure `check off` was run after calibration, so shots are solved with the full plate thickness.
 2. Paint the plate face so each hit leaves a clear mark.
@@ -94,7 +94,7 @@ Up to 4 devices can join. Wi-Fi range from the Heltec's small antenna is roughly
 6. Check for doubled shots. If one hit reports twice, raise the hold-off.
 7. At the end of the session, check the paint marks on the pods. A pod that has moved needs its magnet screws checked and its rubber faces cleaned, and that sensor's residuals watched for drift.
 
-## 10.7 Reading the shot flags
+## 11.7 Reading the shot flags
 
 | Flag | Meaning |
 | --- | --- |
@@ -108,7 +108,7 @@ Up to 4 devices can join. Wi-Fi range from the Heltec's small antenna is roughly
 
 Flagged shots get an amber ring and a note in the app. `sim` shots draw dashed; `cal` and `no_fix` are listed but not plotted.
 
-## 10.8 Between sessions
+## 11.8 Between sessions
 
 - Recalibrate when a held-out check drifts, after re-gluing a sensor, and for every new plate.
 - Inspect the plate for cratering. Damage changes how waves travel locally.

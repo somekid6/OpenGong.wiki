@@ -1,10 +1,10 @@
-# Step 9: Enclosure and Mounting
+# Step 10: Enclosure and Mounting
 
 Box the electronics, hang the box from the plate, fit the sensor pods and clips, and put the antenna and power bank on a fixed post. The arrangement matters: the sensor cables must stay short, nothing may touch the plate except the sensors and the magnets, and everything must stay behind the plate.
 
 ![Five cover pods and three cable clips on a 12 in round plate, seen from the back face, with the box drawn see-through](images/cover_render.png)
 
-## 9.1 The layout
+## 10.1 The layout
 
 The target end is split in two:
 
@@ -15,7 +15,7 @@ Why not put the box on a post behind the target: the sensor cables must be equal
 
 Why not let the box dangle on the chain: a loose box swings and knocks the plate, and any contact with the steel is recorded as a phantom shot.
 
-## 9.2 Prepare the box
+## 10.2 Prepare the box
 
 An IP65/IP67 polycarbonate or ABS junction box, about 120 × 90 × 60 mm, with mounting flanges outside the seal.
 
@@ -26,9 +26,9 @@ An IP65/IP67 polycarbonate or ABS junction box, about 120 × 90 × 60 mm, with m
 5. **Shock-proofing:** conformal-coat both boards. Pad empty space with foam so nothing can move.
 6. **Lid:** a clear lid lets you read the OLED and LED. Without one, the web app shows everything you need.
 
-Wire the sensors into the terminals as in [Step 6, section 6.7](Step-6-Glue-and-Wire-the-Sensors#67-wire-the-sensors-to-the-board): left screw signal, right screw GND and shield. Leave a drip loop on each cable below the gland.
+Wire the sensors into the terminals as in [Step 7, section 7.7](Step-7-Glue-and-Wire-the-Sensors#77-wire-the-sensors-to-the-board): left screw signal, right screw GND and shield. Leave a drip loop on each cable below the gland.
 
-## 9.3 Hang the box
+## 10.3 Hang the box
 
 1. Make a short bracket from steel or aluminium flat bar that hangs from the **same hanger bolt(s) as the chains**.
 2. Fit rubber washers or bushings at the joint. Isolating the box doesn't affect timing, which comes only from the sensors bonded to the steel.
@@ -36,7 +36,7 @@ Wire the sensors into the terminals as in [Step 6, section 6.7](Step-6-Glue-and-
 4. Keep the box inside the plate's outline as seen from the firing line, so the plate covers it from misses.
 5. Don't hang the box from the magnetic sensor covers. Their magnets are sized for a 55 g pod and will slip under a box.
 
-## 9.4 Fit the pods and clips
+## 10.4 Fit the pods and clips
 
 Fit the pods once the sensors are glued, soldered, potted and calibrated. For each sensor:
 
@@ -57,7 +57,7 @@ Route the cables down and back to the box. A cable slapping the plate is a conta
 
 The pod rim stands 1.5 mm off the steel so water drains and the edge can't rattle. Don't seal that gap with foam or tape; anything compressed between pod and plate pushes against the magnets.
 
-## 9.5 Removing the pods for calibration
+## 10.5 Removing the pods for calibration
 
 The jig has to sit flat on the plate, so the pods come off first:
 
@@ -66,20 +66,20 @@ The jig has to sit flat on the plate, so the pods come off first:
 3. Lift the pod clear without sliding it across the sensor.
 4. After calibrating, refit with fresh ties.
 
-## 9.6 Antenna and power on the fixed post
+## 10.6 Antenna and power on the fixed post
 
 - **Antenna:** a 915 MHz dipole (868 in the EU) on a 1–2 m mast, vertical, out of the line of fire, with no steel between it and the firing line. An antenna on the box would sit behind the plate, and steel in the path costs 20 dB or more. Run flexible coax such as RG316 to the box's bulkhead SMA, with a slack loop where it crosses to the swinging part.
 - **Power bank:** in its own small weatherproof box, with a slack loop in the USB cable to the target box. A single power cable tolerates flexing far better than the sensor cables. Check that the bank doesn't switch itself off at the target's low idle current.
 - **No LiPo on the swinging assembly.** A fragment hit on a lithium pouch can start a fire.
 
-## 9.7 Steel shield
+## 10.7 Steel shield
 
 Cover the box, the cables and the bottom of the plate with a steel shield such as 1/4 in steel angle, mounted so that bullet splash spraying along the plate face can't reach anything. Everything electronic, including every cable, must be fully behind the plate under that shield.
 
-## 9.8 Receiver end
+## 10.8 Receiver end
 
 The receiver needs no box for bench use. For a day at the range, any small case with the antenna outside works. Keep its dipole vertical, off the bench, away from vehicles and not where people stand. A 2–3 m pole at the firing line is the cheapest range upgrade.
 
 ## Next
 
-[Step 10: Range Setup and First Shots](Step-10-Range-Setup-and-First-Shots).
+[Step 11: Range Setup and First Shots](Step-11-Range-Setup-and-First-Shots).

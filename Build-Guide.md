@@ -14,22 +14,23 @@ Two assemblies:
 - **The target end**, behind the plate. Five piezo discs glued to the back of the plate, each in a magnetic cover pod, wired to a custom analog board. A Heltec WiFi LoRa 32 V3 plugs into that board, timestamps the five comparator outputs in hardware, solves the impact position and sends it over LoRa. The board sits in a sealed box hung from the plate's hanger hardware. The antenna and USB power bank sit on a fixed post to one side.
 - **The receiver**, at the firing line. A second, stock Heltec V3 with a dipole antenna. It acknowledges each shot, plots it on its OLED, and runs its own Wi-Fi network with a web app that draws your plate to scale with every hit.
 
-## The ten steps
+## The eleven steps
 
 | Step | What you do | Waiting on |
 | --- | --- | --- |
-| [1. Parts and Tools](Step-1-Parts-and-Tools) | Order everything, and check you have the tools | |
-| [2. Order the Analog Board](Step-2-Order-the-Analog-Board) | Upload the gerbers to a board house | Part delivery (1–3 weeks) |
-| [3. Print the Jig and Covers](Step-3-Print-the-Jig-and-Covers) | Set the OpenSCAD parameters to your parts, print, assemble the jig, fit magnets to the pods | Can run while you wait for boards |
-| [4. Assemble the Analog Board](Step-4-Assemble-the-Analog-Board) | Solder the board, check for shorts, set the threshold | Boards and parts |
-| [5. Flash the Firmware](Step-5-Flash-the-Firmware) | Install PlatformIO, flash target and receiver, check them against each other with a synthetic shot | Two Heltec boards |
-| [6. Glue and Wire the Sensors](Step-6-Glue-and-Wire-the-Sensors) | Sand the plate, seat the jig, glue the discs, solder and pot the leads, wire to the board | Jig, plate, discs |
-| [7. Bench Bring-Up](Step-7-Bench-Bring-Up) | Timer sync, threshold, tap test | Everything above |
-| [8. Calibrate](Step-8-Calibrate) | Punch taps through the jig, fit wave speed and channel delays, check against held-out points | |
-| [9. Enclosure and Mounting](Step-9-Enclosure-and-Mounting) | Box the electronics, hang it from the plate, fit the pods and clips, mount antenna and power bank | Calibrated target |
-| [10. Range Setup and First Shots](Step-10-Range-Setup-and-First-Shots) | Signal range test, plate angle and shield, first live fire, web app | |
+| [1. Get the Project Files](Step-1-Get-the-Project-Files) | Download or clone the repository: board files, print models and firmware | |
+| [2. Parts and Tools](Step-2-Parts-and-Tools) | Order everything, and check you have the tools | |
+| [3. Order the Analog Board](Step-3-Order-the-Analog-Board) | Upload the gerbers to a board house | Part delivery (1–3 weeks) |
+| [4. Print the Jig and Covers](Step-4-Print-the-Jig-and-Covers) | Set the OpenSCAD parameters to your parts, print, assemble the jig, fit magnets to the pods | Can run while you wait for boards |
+| [5. Assemble the Analog Board](Step-5-Assemble-the-Analog-Board) | Solder the board, check for shorts, set the threshold | Boards and parts |
+| [6. Flash the Firmware](Step-6-Flash-the-Firmware) | Install PlatformIO, flash target and receiver, check them against each other with a synthetic shot | Two Heltec boards |
+| [7. Glue and Wire the Sensors](Step-7-Glue-and-Wire-the-Sensors) | Sand the plate, seat the jig, glue the discs, solder and pot the leads, wire to the board | Jig, plate, discs |
+| [8. Bench Bring-Up](Step-8-Bench-Bring-Up) | Timer sync, threshold, tap test | Everything above |
+| [9. Calibrate](Step-9-Calibrate) | Punch taps through the jig, fit wave speed and channel delays, check against held-out points | |
+| [10. Enclosure and Mounting](Step-10-Enclosure-and-Mounting) | Box the electronics, hang it from the plate, fit the pods and clips, mount antenna and power bank | Calibrated target |
+| [11. Range Setup and First Shots](Step-11-Range-Setup-and-First-Shots) | Signal range test, plate angle and shield, first live fire, web app | |
 
-Steps 2 and 3 are independent and can start the day you order parts. Step 5 only needs the two Heltec boards, so you can flash and check the radio link before the analog board arrives.
+Steps 3 and 4 are independent and can start the day you order parts. Step 6 only needs the two Heltec boards, so you can flash and check the radio link before the analog board arrives.
 
 ## Skills and tools you need
 
@@ -42,7 +43,7 @@ Steps 2 and 3 are independent and can start the day you order parts. Step 5 only
 
 ## Cost
 
-Parts are roughly US$130–195 plus the power bank, steel shield and antenna mast. The two Heltec boards are the biggest item. [Step 1](Step-1-Parts-and-Tools) has the full list.
+Parts are roughly US$130–195 plus the power bank, steel shield and antenna mast. The two Heltec boards are the biggest item. [Step 2](Step-2-Parts-and-Tools) has the full list.
 
 ## Coordinates and names used throughout
 
@@ -61,4 +62,4 @@ A few conventions appear on every page, so learn them once:
 - The shield protects against splash from your own plate only. On a range with other steel nearby, splash from a target beside or in front of yours can come in from the side or the front and reach the back of the plate. Place the OpenGong target well clear of other steel, out of line with it, and never directly behind or beside another plate's splash zone. If you can't, shield the box and cables on every side that faces other targets.
 - Keep the LiPo off the swinging assembly; a USB power bank in its own box on a fixed post is the design.
 
-[Step 10](Step-10-Range-Setup-and-First-Shots) has the full ammunition table and range rules. Read it before you shoot.
+[Step 11](Step-11-Range-Setup-and-First-Shots) has the full ammunition table and range rules. Read it before you shoot.

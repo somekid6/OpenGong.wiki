@@ -1,10 +1,10 @@
-# Step 8: Calibrate
+# Step 9: Calibrate
 
 Calibration measures two things the jig can't give you: the **wave speed** in your plate and each channel's **fixed delay** (cable, sensor and glue differences). It takes about fifteen minutes with the jig and the centre punch. The fit runs on the target board itself, so no laptop is needed, and you can run it from a phone at the firing line.
 
 Recalibrate for every plate, after re-gluing a sensor, and whenever the held-out check drifts.
 
-## 8.1 How it works
+## 9.1 How it works
 
 You tap the plate through the jig's punch guides at known positions. The fitting points P0–P5 give the fit; the held-out points H1, H2 and H4 check it. With known tap positions, the arrival-time model is linear in the unknowns, so the target solves it directly.
 
@@ -24,13 +24,13 @@ Coordinates are in mm, front view, from the ring centre. Round bosses on the jig
 
 Taps land on the **back face**, the same face as the sensors, so the fit uses zero plate thickness. Live shots on the front face use the real thickness. The firmware handles this: `cal start` assumes back-face taps.
 
-## 8.2 Set up
+## 9.2 Set up
 
-1. If the sensor pods are fitted, take them off ([Step 9](Step-9-Enclosure-and-Mounting#95-removing-the-pods-for-calibration)).
-2. Seat the jig exactly as in [Step 6](Step-6-Glue-and-Wire-the-Sensors#65-seat-the-jig): into the corner on a rectangular plate, or hooked and aligned to the rim mark on a round plate.
+1. If the sensor pods are fitted, take them off ([Step 10](Step-10-Enclosure-and-Mounting#105-removing-the-pods-for-calibration)).
+2. Seat the jig exactly as in [Step 7](Step-7-Glue-and-Wire-the-Sensors#75-seat-the-jig): into the corner on a rectangular plate, or hooked and aligned to the rim mark on a round plate.
 3. Power the target. If you are calibrating from the firing line, power the receiver too and join its Wi-Fi.
 
-## 8.3 From the serial console
+## 9.3 From the serial console
 
 Type these into the target's serial monitor, or into the receiver's, which relays them over LoRa:
 
@@ -64,28 +64,28 @@ After `cal fit`, read the output:
 
 Variants: `cal fit fixv` fits only the delays and keeps the current wave speed. If you calibrate on the front face for some reason, use `cal start front`.
 
-## 8.4 From a phone
+## 9.4 From a phone
 
 ![The calibration wizard on guide P2, with the jig drawn as seen from behind the plate](images/webapp-phone-calibration-tap.png)
 
-1. Join the receiver's Wi-Fi and open the web app ([Step 5](Step-5-Flash-the-Firmware#55-try-the-web-app)).
+1. Join the receiver's Wi-Fi and open the web app ([Step 6](Step-6-Flash-the-Firmware#65-try-the-web-app)).
 2. Open **Target calibration**. It reads the target's current values and offers **Start guided calibration**.
 3. Tap each round guide P0–P5 3–5 times. A diagram of the jig, drawn from the back, shows which guide is next, and each tap appears as it is recorded. **Undo last tap** removes a slip.
 4. The target fits the wave speed and delays. The page shows the fitted values next to the old ones, plus each guide's error.
 5. Apply the fit, then tap each square guide H1, H2 and H4 to check it. Aim for a mean error under 2 mm.
 6. Save the values on the target, or discard them to go back to the saved ones.
 
-The wizard sends the same commands as section 8.3. Commands over LoRa aren't acknowledged, so if the page reports no reply, resend; the wizard never resends `cal undo` by itself. The wizard uses the default jig's guide names, so a modified ring still needs the console with numeric coordinates.
+The wizard sends the same commands as section 9.3. Commands over LoRa aren't acknowledged, so if the page reports no reply, resend; the wizard never resends `cal undo` by itself. The wizard uses the default jig's guide names, so a modified ring still needs the console with numeric coordinates.
 
 **Edit values by hand**, in the same panel, sets the wave speed, thickness, aim point, delays and sensor positions directly.
 
-## 8.5 After calibrating
+## 9.5 After calibrating
 
 - `save` (or the wizard's save) if you haven't.
 - Lift the jig off.
-- Fit the pods and clips ([Step 9](Step-9-Enclosure-and-Mounting#94-fit-the-pods-and-clips)). They don't affect timing, so you calibrate with them off and shoot with them on.
+- Fit the pods and clips ([Step 10](Step-10-Enclosure-and-Mounting#104-fit-the-pods-and-clips)). They don't affect timing, so you calibrate with them off and shoot with them on.
 - Write down the fitted speed and delays. If a later check drifts, the comparison tells you which channel moved.
 
 ## Next
 
-[Step 9: Enclosure and Mounting](Step-9-Enclosure-and-Mounting).
+[Step 10: Enclosure and Mounting](Step-10-Enclosure-and-Mounting).

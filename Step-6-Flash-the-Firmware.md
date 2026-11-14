@@ -1,26 +1,21 @@
-# Step 5: Flash the Firmware
+# Step 6: Flash the Firmware
 
 Both Heltec boards run firmware from the [firmware](https://github.com/somekid6/OpenGong/tree/main/firmware) folder of the repository. The **target** build goes on the board that plugs into the analog board; the **receiver** build goes on the stock board at the firing line. This step needs only the two Heltec boards and their antennas, so you can do it before the analog board is assembled.
 
-## 5.1 Install PlatformIO
+## 6.1 Install PlatformIO
 
-Install [PlatformIO](https://platformio.org/install), either as the VS Code extension or with `pip install platformio`. Clone or download the repository.
+Install [PlatformIO](https://platformio.org/install), either as the VS Code extension or with `pip install platformio`. You need a copy of the repository on your computer; if you don't have one yet, see [Step 1: Get the Project Files](Step-1-Get-the-Project-Files).
 
 <details>
-<summary><b>Step by step: download the repository</b></summary>
+<summary><b>Step by step: open a terminal in a folder</b></summary>
 
-**Without Git (easiest):**
+A terminal is a text window where you type commands. Several steps on this page use one, and most of them have to be run from inside a particular folder.
 
-1. Go to the [OpenGong repository](https://github.com/somekid6/OpenGong).
-2. Click the green **Code** button, then **Download ZIP**.
-3. Unzip it somewhere easy to find, such as your Documents folder. You get a folder called `OpenGong-main` with a `firmware` folder inside it.
+- **Windows:** open the folder in File Explorer, click in the address bar at the top, type `powershell` and press Enter. A PowerShell window opens already in that folder.
+- **macOS:** open Terminal (in Applications > Utilities), type `cd ` with a space after it, drag the folder from Finder into the Terminal window, and press Enter.
+- **Linux:** in most file managers, right-click inside the folder and choose **Open in Terminal**.
 
-**With Git:**
-
-1. Open a terminal in the folder you want the project in.
-2. Run `git clone https://github.com/somekid6/OpenGong.git`
-
-To get updates later, run `git pull` inside the `OpenGong` folder, or download the ZIP again. New to Git? [Get the project files](Home#get-the-project-files) on the Home page walks through installing it and cloning on Windows, macOS and Linux.
+To check where you are, type `dir` (Windows) or `ls` (macOS / Linux) and press Enter. It lists the files in the current folder.
 
 </details>
 
@@ -33,7 +28,7 @@ If you would rather click buttons than type commands, use the extension and skip
 2. Open it, click the **Extensions** icon on the left bar (four squares), search for **PlatformIO IDE** and click **Install**. It takes a few minutes and asks you to restart VS Code when done.
 3. Choose **File > Open Folder** and pick the `firmware` folder inside the repository (not the top-level `OpenGong` folder). PlatformIO recognises the project from its `platformio.ini` file.
 
-Step 5.3 explains which buttons to click to build and flash.
+Step 6.3 explains which buttons to click to build and flash.
 
 </details>
 
@@ -44,7 +39,7 @@ If you want the command line version and don't have pip yet, it comes with Pytho
 
 1. Download Python 3 from [python.org](https://www.python.org/downloads/windows/), or run `winget install Python.Python.3.12`.
 2. In the installer, tick **Add python.exe to PATH** before clicking Install. pip is included.
-3. Open a new terminal and check it works: `py -m pip --version`
+3. Open a new terminal (any folder will do; see **open a terminal in a folder** above) and check it works: `py -m pip --version`
 4. Install PlatformIO: `py -m pip install platformio`
 
 </details>
@@ -53,7 +48,7 @@ If you want the command line version and don't have pip yet, it comes with Pytho
 <summary><b>macOS</b></summary>
 
 1. Install Python 3 with [Homebrew](https://brew.sh) (`brew install python`) or the installer from [python.org](https://www.python.org/downloads/macos/). pip is included.
-2. Check it works: `python3 -m pip --version`
+2. Open a new terminal (any folder will do; see **open a terminal in a folder** above) and check it works: `python3 -m pip --version`
 3. Install PlatformIO: `python3 -m pip install platformio`
 
 With Homebrew's Python, pip may refuse with an `externally-managed-environment` error. In that case use `brew install platformio` instead.
@@ -67,7 +62,7 @@ With Homebrew's Python, pip may refuse with an `externally-managed-environment` 
    - Debian / Ubuntu: `sudo apt install python3-pip python3-venv`
    - Fedora: `sudo dnf install python3-pip`
    - Arch: `sudo pacman -S python-pip`
-2. Check it works: `python3 -m pip --version`
+2. Open a new terminal (any folder will do; see **open a terminal in a folder** above) and check it works: `python3 -m pip --version`
 3. Install PlatformIO: `python3 -m pip install --user platformio`
 
 On newer distributions pip may refuse with an `externally-managed-environment` error. In that case install `pipx` from your package manager and run `pipx install platformio`. If `pio` isn't found afterwards, add `~/.local/bin` to your `PATH`.
@@ -76,7 +71,7 @@ On newer distributions pip may refuse with an `externally-managed-environment` e
 
 The project uses Arduino-ESP32 3.x on the pioarduino platform because the capture code needs the ESP-IDF 5 MCPWM capture driver. PlatformIO fetches the platform and the two libraries (RadioLib and the ThingPulse SSD1306 driver) on the first build, so the first build takes a few minutes and needs an internet connection.
 
-## 5.2 Settings to check before building
+## 6.2 Settings to check before building
 
 All of these have sensible defaults for a single system in the US. Change them only if they apply to you:
 
@@ -107,15 +102,15 @@ Both boards must use the same LoRa settings, so if you change the band or networ
    ```
 
    For the Wi-Fi name, keep the quotes: `'-DOG_WIFI_SSID="MyGong"'`
-4. Save the file. The change takes effect the next time you build and flash in step 5.3.
+4. Save the file. The change takes effect the next time you build and flash in step 6.3.
 
 </details>
 
-## 5.3 Build and flash
+## 6.3 Build and flash
 
 **Attach each board's antenna before powering it.**
 
-From the `firmware` folder:
+Open a terminal in the `firmware` folder (see **open a terminal in a folder** in [step 6.1](#61-install-platformio)) and type `dir` (Windows) or `ls` (macOS / Linux). You should see `platformio.ini` in the list. Then run:
 
 ```
 pio run -e target   -t upload     # with the target board plugged in over USB
@@ -126,19 +121,6 @@ pio device monitor                # serial console, 115200 baud
 Label the boards once they are flashed. They look identical.
 
 If the upload can't find the port, hold the board's **PRG** button while plugging in USB, or check that the USB cable carries data and not just power.
-
-<details>
-<summary><b>Step by step: open a terminal in the firmware folder</b></summary>
-
-The commands above have to be run from inside the `firmware` folder.
-
-- **Windows:** open the `firmware` folder in File Explorer, click in the address bar at the top, type `cmd` and press Enter. A Command Prompt opens already in that folder.
-- **macOS:** open Terminal (in Applications > Utilities), type `cd ` with a space after it, drag the `firmware` folder from Finder into the Terminal window, and press Enter.
-- **Linux:** in most file managers, right-click inside the `firmware` folder and choose **Open in Terminal**.
-
-To check you are in the right place, type `dir` (Windows) or `ls` (macOS / Linux) and press Enter. You should see `platformio.ini` in the list.
-
-</details>
 
 <details>
 <summary><b>Step by step: flash both boards from the command line</b></summary>
@@ -183,7 +165,7 @@ Don't use the tick and arrow buttons on the blue bar at the bottom of the window
 
 </details>
 
-## 5.4 Check the boards talk to each other
+## 6.4 Check the boards talk to each other
 
 With both boards powered and a few metres apart:
 
@@ -193,7 +175,7 @@ With both boards powered and a few metres apart:
 The serial monitor is a text window where you type commands to a board and read its replies. You will use it here and again during calibration.
 
 1. Plug the board you want to talk to into the computer over USB. Power the other board from a USB power bank or a second USB port.
-2. In a terminal in the `firmware` folder, type `pio device monitor --echo` and press Enter. (In the VS Code extension, click **target** > **General** > **Monitor** instead. That monitor doesn't show what you type, but the commands still work.)
+2. In a terminal in the `firmware` folder (see **open a terminal in a folder** in [step 6.1](#61-install-platformio)), type `pio device monitor --echo` and press Enter. (In the VS Code extension, click **target** > **General** > **Monitor** instead. That monitor doesn't show what you type, but the commands still work.)
 3. The window shows `Terminal on COM5` or similar, then sits waiting. Lines the board prints appear here as they happen.
 4. Type a command, such as `show`, and press **Enter**. The board's reply appears below it. `--echo` makes the letters you type show up as you type them; without it you are typing blind, though the command still works.
 5. To close the monitor, press **Ctrl+C**. Close it before flashing again, because the upload can't use the port while the monitor has it open.
@@ -210,7 +192,7 @@ If you only see garbled characters, the speed is wrong. `pio device monitor` run
 
 If the receiver hears nothing, see [Troubleshooting](Troubleshooting#receiver-hears-nothing).
 
-## 5.5 Try the web app
+## 6.5 Try the web app
 
 1. On a phone or laptop, join the Wi-Fi network **OpenGong** (password `opengong`). The receiver's OLED also shows the name and address until the first shot arrives.
 2. Open **http://192.168.4.1/**. Any address typed while on that network lands on the app.
@@ -218,7 +200,7 @@ If the receiver hears nothing, see [Troubleshooting](Troubleshooting#receiver-he
 
 You can also type target commands into the **receiver's** serial monitor. Anything that doesn't start with `rx ` is relayed to the target over LoRa, and the reply comes back the same way. That is how you will calibrate from the firing line later.
 
-## 5.6 The commands you will use most
+## 6.6 The commands you will use most
 
 | Command | Effect |
 | --- | --- |
@@ -231,7 +213,7 @@ You can also type target commands into the **receiver's** serial monitor. Anythi
 | `save`, `load`, `defaults`, `reboot` | Flash storage. Changes are live at once but are lost on reboot unless saved. |
 | `sim <pt> [noise_ns]` | Synthetic hit at a point or guide name |
 | `check <pt>` / `check off` | Report each shot's error from a known point |
-| `cal ...` | Calibration ([Step 8](Step-8-Calibrate)) |
+| `cal ...` | Calibration ([Step 9](Step-9-Calibrate)) |
 | `rx clear`, `rx stats`, `rx help` | Receiver-only commands |
 
 <details>
@@ -252,4 +234,4 @@ The full list is in the [firmware README](https://github.com/somekid6/OpenGong/b
 
 ## Next
 
-[Step 6: Glue and Wire the Sensors](Step-6-Glue-and-Wire-the-Sensors).
+[Step 7: Glue and Wire the Sensors](Step-7-Glue-and-Wire-the-Sensors).

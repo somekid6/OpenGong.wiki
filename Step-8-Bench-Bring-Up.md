@@ -1,10 +1,10 @@
-# Step 7: Bench Bring-Up
+# Step 8: Bench Bring-Up
 
 With the sensors wired to the board and the Heltec flashed, bring the target up on the bench and prove that each part works before you calibrate. Work through the checks in order; each one depends on the one before.
 
 For all of this, the target's serial monitor is open at 115200 baud (`pio device monitor`), the antenna is attached, and the plate is lying on something soft so it can't rattle against the bench.
 
-## 7.1 Set the plate thickness and sensor positions
+## 8.1 Set the plate thickness and sensor positions
 
 Run `show`. The defaults are the 120 mm jig ring (S1–S5 on channels 1–5, S4 straight down), a wave speed of 5900 m/s and a thickness of 9.5 mm (3/8 in).
 
@@ -14,7 +14,7 @@ Run `show`. The defaults are the 120 mm jig ring (S1–S5 on channels 1–5, S4 
 
 Settings are stored on the target board in flash, so each target keeps its own.
 
-## 7.2 Check timer sync
+## 8.2 Check timer sync
 
 The five capture inputs are spread over two hardware timer groups (channels 1–3 on one, 4–5 on the other), and the firmware synchronises them through GPIO48 before every arm. Check that it works:
 
@@ -24,7 +24,7 @@ The five capture inputs are spread over two hardware timer groups (channels 1–
 
 If you have no generator, a single firm tap at the ring centre (P0) is a rough stand-in, since all five sensors are the same distance away. Expect the spread to be tens of ns rather than ±25.
 
-## 7.3 Set the threshold
+## 8.3 Set the threshold
 
 `stats` prints per-channel edge counts while the target is armed. With the plate quiet:
 
@@ -34,7 +34,7 @@ If you have no generator, a single firm tap at the ring centre (P0) is a rough s
 
 Typical starting point: VTH about 0.1–0.3 V above VMID. Yours depends on the sensors, the glue and the environment.
 
-## 7.4 Tap test
+## 8.4 Tap test
 
 Fire the automatic centre punch on the back face near the ring centre:
 
@@ -44,7 +44,7 @@ Fire the automatic centre punch on the back face near the ring centre:
 
 If a channel never fires, check that sensor's wiring at the terminal, the solder joints at the disc, and the amplifier output on its test point (TP1–TP5) with a scope. If a shot is rejected (`"type":"reject"`), fewer than `minch` channels (default 4) fired within the 200 µs window.
 
-## 7.5 Check the receiver side
+## 8.5 Check the receiver side
 
 With both boards powered:
 
@@ -52,10 +52,10 @@ With both boards powered:
 - `stats` on the target shows sent, acked and failed counts. Taps should all be acked.
 - The web app should list every tap. Open **Target setup** once and enter your plate shape, size and bullet diameter so the plate draws to scale.
 
-## 7.6 Mark the frame on the plate
+## 8.6 Mark the frame on the plate
 
-Before the jig comes off for good, paint-mark the plate's top (the direction S1's arrow points) and, on a round plate, the rim alignment mark from [Step 6](Step-6-Glue-and-Wire-the-Sensors#65-seat-the-jig). You will need both every time you calibrate.
+Before the jig comes off for good, paint-mark the plate's top (the direction S1's arrow points) and, on a round plate, the rim alignment mark from [Step 7](Step-7-Glue-and-Wire-the-Sensors#75-seat-the-jig). You will need both every time you calibrate.
 
 ## Next
 
-[Step 8: Calibrate](Step-8-Calibrate).
+[Step 9: Calibrate](Step-9-Calibrate).
