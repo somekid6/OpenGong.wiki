@@ -7,11 +7,20 @@ Order the long-lead items first: the Heltec boards, the pot magnets and the PCB 
 | Item | Qty | Notes | ~Cost |
 | --- | --- | --- | --- |
 | Heltec WiFi LoRa 32 **V3** | 2 | ESP32-S3 + SX1262 + OLED. One is the target, one the receiver. **Pick the band option for your region:** 902–928 MHz in the US (and anywhere else that uses 915 MHz), 863–870 MHz in the EU. Don't buy the 433 MHz or 470–510 MHz versions: their radio front end and antenna are tuned for the wrong frequency, and the firmware can't fix that. Both boards must be the same band. V3.0, V3.1 and V3.2 all work; a V3.2 needs a one-line firmware change for the battery reading ([Step 6](Step-6-Flash-the-Firmware)). | $40 |
-| 915 MHz half-wave (sleeve) dipole antenna, SMA (868 MHz in the EU) | 2 | Replace the stock spring stubs; one per board. Not a spring, helical or short quarter-wave whip. Check that it is rated for your band: cheap "LoRa" listings often ship 433 or 868 MHz parts. | $10 |
-| U.FL to SMA bulkhead pigtail | 1 | Antenna feed through the target enclosure wall. | $3 |
-| Flexible coax, RG316 or similar, with SMA ends | 1 run | From the box to the antenna mast, long enough for a slack loop. | $5–10 |
+| 915 MHz half-wave (sleeve) dipole antenna, **SMA male** (868 MHz in the EU) | 2 | Replace the stock spring stubs; one per board. Not a spring, helical or short quarter-wave whip. Check that it is rated for your band: cheap "LoRa" listings often ship 433 or 868 MHz parts. | $10 |
+| U.FL to **SMA female** bulkhead pigtail | 1 | Antenna feed through the target enclosure wall. | $3 |
+| Flexible coax, RG316 or similar, **SMA male to SMA female** | 1 run | From the box to the antenna mast, long enough for a slack loop. The male end screws onto the box's bulkhead; the antenna screws onto the female end. A female end of the bulkhead type can be bolted to a bracket on the mast. | $5–10 |
 | USB power bank | 1 | Must supply at least 600 mA and **must not auto-shutoff** at low current. Many banks switch off when the load drops below 50–100 mA; check yours before you rely on it. | $0–20 |
 | USB-C cable | 2 | One to power the target, one for the receiver and for flashing. | |
+
+**Check the SMA genders before you order.** Every joint in the antenna chain needs one male and one female connector, and sellers mix them freely. The chain for the target is: Heltec U.FL → pigtail → **female** bulkhead on the box → **male** end of the coax … **female** end of the coax → **male** antenna.
+
+- **SMA male** (plug): a centre **pin**, inside a nut that is threaded on the **inside**.
+- **SMA female** (jack): a centre **socket** (hole), with the thread on the **outside** of the body.
+
+Avoid **RP-SMA** (reverse-polarity SMA) parts, common on Wi-Fi antennas and cables. They swap the pin and the socket but keep the same threads, so an RP-SMA part screws onto an SMA part and looks right, but the centre conductor never connects and you get almost no range. Listings often just say "SMA"; look at the photo for the pin, or check the title for "RP".
+
+If a part arrives with the wrong gender, an SMA male-to-female or female-to-female adapter fixes it. Each adapter costs a little signal, so use at most one or two.
 
 ## 2.2 Analog board parts
 
