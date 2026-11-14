@@ -15,6 +15,10 @@
 
 **[Troubleshooting](Troubleshooting)**
 
+**[Accessories and Tips](Accessories-and-Tips)**
+
+- [Acid-Etch an Aiming Target](Acid-Etch-an-Aiming-Target)
+
 ---
 
 [Main repository](https://github.com/somekid6/OpenGong)

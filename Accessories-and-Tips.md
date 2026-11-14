@@ -1,0 +1,16 @@
+# Accessories and Tips
+
+Optional extras and how-tos that aren't part of the core build. None of these are needed for OpenGong to work. Finish the [Build Guide](Build-Guide) first, or at least read it, so you know how each one fits with the sensors, calibration and range setup.
+
+> [!WARNING]
+> **Work in progress.** These guides have not been tested on a finished OpenGong target. Treat them as starting points and check the results yourself.
+
+## Guides
+
+| Guide | What it covers |
+| --- | --- |
+| [Acid-Etch an Aiming Target](Acid-Etch-an-Aiming-Target) | Etch a permanent aiming mark into the front face of the AR500 plate, centred on the sensor ring, so it shows through paint and gives you a precise point of aim |
+
+## Suggesting a guide
+
+Have a tip, a printed accessory or a technique that worked for you? Open an issue or a pull request in the [main repository](https://github.com/somekid6/OpenGong) and it can be added here.

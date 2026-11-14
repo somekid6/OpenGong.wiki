@@ -9,6 +9,7 @@ OpenGong is an open-source electronic steel target. Five piezo sensors glued to 
 
 - **[Build Guide](Build-Guide)**: the whole build, start to finish, in ten steps. Begin with [Step 1: Parts and Tools](Step-1-Parts-and-Tools).
 - **[Troubleshooting](Troubleshooting)**: symptoms and fixes for bring-up, calibration and the radio link.
+- **[Accessories and Tips](Accessories-and-Tips)**: optional extras and how-tos, such as [etching an aiming target](Acid-Etch-an-Aiming-Target) onto the plate face.
 
 ## Reference documents in the main repository
 
