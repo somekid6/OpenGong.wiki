@@ -40,7 +40,10 @@ Press F5 and read the console. Note the `SENSOR S1 … S5` and `PUNCH` lines: th
 
 To export from the OpenSCAD GUI, set `part` (and `segment_index` for the ring segments) in the Customizer, render with **F6**, then export with **F7**. Repeat for each part.
 
-Or from a command line (bash shown; add `-D` overrides for any values you changed, such as `-D disc_d=12.7`):
+<details>
+<summary>Or export everything from a command line</summary>
+
+Bash shown; add `-D` overrides for any values you changed, such as `-D disc_d=12.7`.
 
 ```sh
 # Jig
@@ -61,6 +64,8 @@ S=opengong_cover.scad
 for i in 1 2 3 4 5; do openscad -o pod_S$i.stl -D 'part="pod"' -D "pod_label=\"S$i\"" $S; done
 openscad -o clip.stl -D 'part="clip"' $S
 ```
+
+</details>
 
 ### What to print
 
