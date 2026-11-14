@@ -20,7 +20,7 @@ Install [PlatformIO](https://platformio.org/install), either as the VS Code exte
 1. Open a terminal in the folder you want the project in.
 2. Run `git clone https://github.com/somekid6/OpenGong.git`
 
-To get updates later, run `git pull` inside the `OpenGong` folder, or download the ZIP again.
+To get updates later, run `git pull` inside the `OpenGong` folder, or download the ZIP again. New to Git? [Get the project files](Home#get-the-project-files) on the Home page walks through installing it and cloning on Windows, macOS and Linux.
 
 </details>
 
