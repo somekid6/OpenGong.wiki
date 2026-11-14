@@ -85,6 +85,7 @@ You print these yourself in [Step 4](Step-4-Print-the-Jig-and-Covers).
 | Steel shield, such as 1/4 in steel angle | | Covers the box from bullet splash. | varies |
 | Mast or pole for the target antenna, 1–2 m | 1 | Plus a 2–3 m pole at the firing line if you want more range. | varies |
 | Conformal coating spray, hot glue or RTV, foam padding | | Shock-proofing the boards in the box. | $10 |
+| **The receiver rows below are in addition to the target enclosure parts above.** The receiver needs its own set; don't take any of them from the target's. | | | |
 | **Receiver, personal case (optional):** a printed Heltec V3 case, about 50 g of PETG, plus a protected Li-ion cell if the case has a battery bay | 1 | Pick a ready-made design with an SMA hole ([Step 10](Step-10-Enclosure-and-Mounting#1081-personal-case)). Check the cell's plug polarity before connecting it. | $0–10 |
 | **Receiver, range-mounted box (optional):** IP65/IP67 polycarbonate or ABS box about 100 × 70 × 50 mm, IP67 panel-mount USB-C socket with cap, M12 breather vent, desiccant | 1 | Plastic, not metal, or the Wi-Fi can't get out. Uses the receiver's bulkhead pigtail and the second coax run above ([Step 10](Step-10-Enclosure-and-Mounting#1082-range-mounted-box)). | $20–30 |
 
