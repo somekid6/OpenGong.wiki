@@ -27,7 +27,7 @@ Taps land on the **back face**, the same face as the sensors, so the fit uses ze
 ## 9.2 Set up
 
 1. If the sensor pods are fitted, take them off ([Step 10](Step-10-Enclosure-and-Mounting#105-removing-the-pods-for-calibration)).
-2. Seat the jig exactly as in [Step 7](Step-7-Glue-and-Wire-the-Sensors#75-seat-the-jig): into the corner on a rectangular plate, or hooked and aligned to the rim mark on a round plate.
+2. Seat the jig exactly as in [Step 7](Step-7-Glue-and-Wire-the-Sensors#74-seat-the-jig-and-prepare-the-plate): into the corner on a rectangular plate, or hooked and aligned to the rim mark on a round plate.
 3. Power the target. If you are calibrating from the firing line, power the receiver too and join its Wi-Fi.
 
 ## 9.3 From the serial console

@@ -54,7 +54,7 @@ With both boards powered:
 
 ## 8.6 Mark the frame on the plate
 
-Before the jig comes off for good, paint-mark the plate's top (the direction S1's arrow points) and, on a round plate, the rim alignment mark from [Step 7](Step-7-Glue-and-Wire-the-Sensors#75-seat-the-jig). You will need both every time you calibrate.
+Before the jig comes off for good, paint-mark the plate's top (the direction S1's arrow points) and, on a round plate, the rim alignment mark from [Step 7](Step-7-Glue-and-Wire-the-Sensors#74-seat-the-jig-and-prepare-the-plate). You will need both every time you calibrate.
 
 ## Next
 

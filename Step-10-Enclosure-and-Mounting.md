@@ -26,7 +26,7 @@ An IP65/IP67 polycarbonate or ABS junction box, about 120 × 90 × 60 mm, with m
 5. **Shock-proofing:** conformal-coat both boards. Pad empty space with foam so nothing can move.
 6. **Lid:** a clear lid lets you read the OLED and LED. Without one, the web app shows everything you need.
 
-Wire the sensors into the terminals as in [Step 7, section 7.7](Step-7-Glue-and-Wire-the-Sensors#77-wire-the-sensors-to-the-board): left screw signal, right screw GND and shield. Leave a drip loop on each cable below the gland.
+Wire the sensors into the terminals as in [Step 7, section 7.6](Step-7-Glue-and-Wire-the-Sensors#76-wire-the-sensors-to-the-board): left screw signal, right screw GND and shield. Leave a drip loop on each cable below the gland.
 
 ## 10.3 Hang the box
 

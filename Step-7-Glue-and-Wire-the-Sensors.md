@@ -22,11 +22,31 @@ Decide now whether to solder the leads before or after gluing. Soldering first l
 
 ## 7.3 Solder the leads
 
-Each disc gets a short length of the 2-core shielded cable:
+Each disc gets a short length of the 2-core shielded cable. Open the section that matches your discs, then follow the rules below it, which apply to both.
+
+<details>
+<summary><b>Bare discs: solder directly</b></summary>
 
 - **Core 1 → ceramic** (the silvered centre electrode). Use a small blob of solder near the edge of the electrode, with a hot iron and a quick touch. Prolonged heat can damage the piezo ceramic.
 - **Core 2 → brass**, at the rim of the disc, outside the ceramic.
-- **Shield: leave unconnected at the sensor end.** Trim it back and insulate it. The shield is grounded at the board only.
+
+</details>
+
+<details>
+<summary><b>Pre-wired discs: splice the factory leads</b></summary>
+
+If your discs came with leads already soldered on, keep the factory joints. Desoldering and redoing them heats the ceramic twice for no gain.
+
+1. Check which lead goes to the ceramic electrode and which to the brass. It's usually red to ceramic and black to brass, but look at the joints to be sure.
+2. Cut the factory leads to 1–2 cm. They're unshielded, so keep them as short as you can.
+3. Splice them to the shielded cable: the **ceramic** lead to **core 1** and the **brass** lead to **core 2**. Insulate each splice with heat-shrink, keeping the hot air away from the disc.
+4. When you pot the joints (below), run the silicone over the splices too, so a tug on the cable can't pull on the thin factory wires.
+
+Measure the equal cable lengths from the disc, including the factory tail. If you solder before gluing, make sure the splices are slim enough to pass through the jig's 10 mm boss. If they aren't, splice after the jig comes off.
+
+</details>
+
+**Shield: leave unconnected at the sensor end.** Trim it back and insulate it. The shield is grounded at the board only.
 
 Wire **every disc the same way**. The comparator detects a rising edge, so a disc with swapped leads would trigger on the wrong half of the wave.
 
@@ -34,15 +54,11 @@ Cut all five cables **to the same length, under 30 cm**, long enough to reach th
 
 Once soldered, pot each disc's solder joints in a small dome of neutral-cure silicone. Keep the silicone to the joints and the top of the disc; it should not run under the disc or spread far across the steel. Let it cure.
 
-## 7.4 Prepare the plate
-
-Sand the five sensor spots on the **back face** to bright metal. Seat the assembled jig on the plate first (section 7.5) and mark the pocket positions with a pen, or sand a generous patch around each spot. Then wipe them with isopropyl alcohol.
-
-**Glue the same day you sand.** Bare AR500 starts to oxidise within hours.
+## 7.4 Seat the jig and prepare the plate
 
 Never drill or weld the plate; heat ruins its hardness.
 
-## 7.5 Seat the jig
+### Seat the jig
 
 Put the jig flat on the back face with the "up" arrow on segment S1 pointing to the top of the plate as it hangs.
 
@@ -54,7 +70,16 @@ Put the jig flat on the back face with the "up" arrow on segment S1 pointing to 
 2. Snap the flex hook over the top of the rim. Its thin beam presses against the rim and pushes the plate onto the two fixed hooks, which centres the ring even if the plate diameter is off by about ±1 mm.
 3. A round plate has no edge to set rotation. Turn the jig until the sight groove and V-notch on the top hook line up with the centre of the hanger hole, or with a paint mark you put on the rim. A 1 mm misalignment at the rim rotates every coordinate by about 0.4°, which is under 0.7 mm of error at 100 mm from centre. Mark the rim so you can repeat the alignment at every calibration.
 
-## 7.6 Glue the discs
+### Prepare the plate
+
+1. With the jig seated, mark each pocket position on the plate with a pen.
+2. Lift the jig off and sand the five marked spots on the **back face** to bright metal. If you'd rather not mark, sand a generous patch around each spot.
+3. Wipe the spots with isopropyl alcohol.
+4. Seat the jig again exactly as above.
+
+**Glue the same day you sand.** Bare AR500 starts to oxidise within hours.
+
+## 7.5 Glue the discs
 
 Put the glue on the plate **before** the disc goes in. Once a disc is in its pocket there is only about 0.15 mm of clearance around it, so glue can't be worked under it afterwards.
 
@@ -67,7 +92,7 @@ Put the glue on the plate **before** the disc goes in. Once a disc is in its poc
 
 Keep the jig. It goes back on for calibration.
 
-## 7.7 Wire the sensors to the board
+## 7.6 Wire the sensors to the board
 
 Each terminal on the analog board has two screws:
 
