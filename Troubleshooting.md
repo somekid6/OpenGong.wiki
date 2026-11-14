@@ -13,7 +13,7 @@ Symptoms grouped by build stage. Each entry says what to check first. Where a fi
 
 ### All comparators fire continuously
 
-VTH is below VMID. Turn RV1 until TP7 reads above TP6, then set it properly in [Step 8](Step-8-Bench-Bring-Up#83-set-the-threshold).
+VTH is below VMID. Turn RV1 until TP7 reads above TP6, then set it properly in [Step 8](Step-8-Bench-Bring-Up#84-set-the-threshold).
 
 ### The first arrival goes negative
 

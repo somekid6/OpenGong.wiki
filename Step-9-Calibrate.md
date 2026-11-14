@@ -54,7 +54,7 @@ Tap each guide 3–5 times with the automatic centre punch, squarely down the bo
 
 After `cal fit`, read the output:
 
-- **Wave speed** should land somewhere around 5900 m/s for AR500. A value far outside 2500–7000 m/s means the sensor coordinates or tap positions are wrong.
+- **Wave speed** should land somewhere around 5900 m/s for AR400, AR500 or AR550. A value far outside 2500–7000 m/s means the sensor coordinates or tap positions are wrong.
 - **Channel delays** are relative to channel 1, so they can be negative. Tens to a few hundred ns is normal.
 - **Per-point error** at P0–P5 should be about 1 mm or less.
 
