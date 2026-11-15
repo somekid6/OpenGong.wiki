@@ -56,7 +56,7 @@ Do this before live fire, every time you set up at a new site or distance. Nobod
 Repeat with people standing in their usual positions. If the margin is thin:
 
 1. **First, raise the antennas.** Doubling the height of one antenna gains about 6 dB; doubling both gains about 12 dB.
-2. Then move to SF9 or a higher transmit power in [OpenGongProto.h](https://github.com/somekid6/OpenGong/blob/main/firmware/lib/OpenGongProto/OpenGongProto.h), and reflash **both** boards.
+2. Then move to SF9 in [OpenGongProto.h](https://github.com/somekid6/OpenGong/blob/main/firmware/lib/OpenGongProto/OpenGongProto.h), or raise the transmit power with `-DOG_LORA_POWER_DBM` in [platformio.ini](https://github.com/somekid6/OpenGong/blob/main/firmware/platformio.ini) (US only: the EU limit is +14 dBm, the default there), and reflash **both** boards.
 
 The design range is 500 m with about 40 dB of margin over open ground; 1 km is a realistic planning figure. Brush and trees cost 10–20 dB, people and vehicles 5–10 dB, and steel in the path 20 dB or more.
 

@@ -199,6 +199,7 @@ You can also type target commands into the **receiver's** serial monitor. Anythi
 | `set hold <ms>` | Hold-off after each shot (default 250) |
 | `set minch <n>` | Channels needed for a shot (default 4) |
 | `save`, `load`, `defaults`, `reboot` | Flash storage. Changes are live at once but are lost on reboot unless saved. |
+| `export` | Print every setting as a `set` command: a backup you can paste back in |
 | `sim <pt> [noise_ns]` | Synthetic hit at a point or guide name |
 | `check <pt>` / `check off` | Report each shot's error from a known point |
 | `cal ...` | Calibration ([Step 9](Step-9-Calibrate)) |
@@ -215,6 +216,19 @@ Settings changed with `set` work straight away but are forgotten when the board 
 4. Type `save` and press Enter.
 
 If you get into a muddle, `load` goes back to the last saved settings and `defaults` goes back to the factory settings (followed by `save` to keep them).
+
+</details>
+
+<details>
+<summary><b>Updating the firmware later</b></summary>
+
+Saved settings and calibration survive a firmware update, so you don't need to calibrate again. To be safe, back them up first:
+
+1. Open the target's serial monitor, type `export` and press Enter.
+2. Copy the lines it prints into a text file and keep it.
+3. Flash the new firmware as in 6.3.
+
+If the target ever starts without saved settings, its OLED shows **NOT CALIBRATED - save** and the web app flags it. Paste your saved lines into the serial monitor one at a time, then type `save`.
 
 </details>
 

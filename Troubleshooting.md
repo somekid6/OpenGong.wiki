@@ -171,6 +171,14 @@ The LoRa reply was lost. Resend. If it keeps happening, run the signal range tes
 
 </details>
 
+<a name="the-target-says-not-calibrated"></a>
+<details>
+<summary><b>The target says NOT CALIBRATED</b></summary>
+
+The target has no usable saved settings, so it is running on the built-in defaults and its hits will be off. This is normal on a new board or after `defaults`. Otherwise, read the boot message on the target's serial monitor: it says whether nothing was saved or the saved values couldn't be used, and why. To fix it, paste a backup from `export` and `save`, or calibrate again ([Step 9](Step-9-Calibrate)) and `save`. The warning clears as soon as you save.
+
+</details>
+
 ## Shooting
 
 <a name="shots-near-the-ring-edge-are-flagged-high_resid"></a>
