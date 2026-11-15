@@ -167,7 +167,7 @@ One sensor is off. Compare the fitted delays with the previous calibration; a de
 <details>
 <summary><b>Calibration from the phone stalls</b></summary>
 
-The LoRa reply was lost. Resend. If it keeps happening, run the signal range test; the calibration relay needs a healthy link.
+The LoRa reply was lost. The web app already resends each command twice before it gives up, and the target runs a resent command only once, so pressing the button again is safe. If it keeps happening, run the signal range test; the calibration relay needs a healthy link.
 
 </details>
 
