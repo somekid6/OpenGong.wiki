@@ -73,6 +73,10 @@ You print these yourself in [Step 4](Step-4-Print-the-Jig-and-Covers).
 
 ## 2.5 Enclosure and mounting
 
+The target and the receiver each need their own enclosure parts. Buy the target's lists (2.5.1 to 2.5.3) in full. The receiver lists (2.5.4 and 2.5.5) are optional extras; pick one or neither. They come **in addition to** the target's parts, so don't take any of them from the target's set.
+
+### 2.5.1 Target box
+
 | Item | Qty | Notes | ~Cost |
 | --- | --- | --- | --- |
 | IP65/IP67 polycarbonate or ABS junction box, about 120 × 90 × 60 mm | 1 | Mounting flanges outside the seal. A clear lid lets you see the OLED. | $10–15 |
@@ -80,19 +84,47 @@ You print these yourself in [Step 4](Step-4-Print-the-Jig-and-Covers).
 | ePTFE breather vent, M12 | 1 | Lets the box breathe without letting water in. | $3 |
 | Silica gel desiccant pack | 1–2 | | $1 |
 | M3 standoffs and screws for the analog board | 4 sets | The board has four M3 holes. | $2 |
+| Conformal coating spray, hot glue or RTV, foam padding | | Shock-proofing the boards in the box. | $10 |
 | Small weatherproof box for the power bank | 1 | | $5–10 |
-| **Box bracket parts.** The bracket hangs the box from the plate's hanger bolts ([Step 10](Step-10-Enclosure-and-Mounting#103-hang-the-box)). It must be custom fit to your plate and box, so this guide doesn't give exact lengths or sizes. Measure your plate and cut the parts to suit. All of them are at a local hardware store. | | | |
+
+### 2.5.2 Target box bracket
+
+The bracket hangs the box from the plate's hanger bolts ([Step 10](Step-10-Enclosure-and-Mounting#103-hang-the-box)). It must be custom fit to your plate and box, so this guide doesn't give exact lengths or sizes. Measure your plate and cut the parts to suit. All of them are at a local hardware store.
+
+| Item | Qty | Notes | ~Cost |
+| --- | --- | --- | --- |
 | Square tube, **aluminium**, about 25 mm (1 in), 1.6 mm (1/16 in) wall or thicker | 1 short length | Cut into one spacer per hanger bolt. The spacer length sets how far the box stands off the plate. | $5 |
 | Flat bar, **aluminium**, about 25 mm (1 in) wide, 5–6 mm (3/16–1/4 in) thick, 6061 if the store has it | 1 length | The strap the box hangs from, plus a crossbar for a plate with two hanger holes. Aluminium won't rust, cuts with a hacksaw, drills easily, and its low weight keeps the plate hanging closer to vertical. Don't go thinner than 3/16 in: thin aluminium can crack at the holes after many hits. Steel works too (1/8 in is thick enough), but paint or galvanize it, including the cut ends and holes, or it rusts. | $5–10 |
 | Hanger bolts with nyloc nuts and fender washers | 1 per hanger hole | Same diameter as the plate's own bolts but longer, since they now pass through the spacer and the bar. | $3 |
 | Rubber pads, rubber washers and top-hat rubber bushings | 1 set per hanger hole | Isolate the bracket from the plate and the bolt. Cut pads from rubber sheet if you can't buy them. | $5 |
 | Small bolts and nyloc nuts, M4–M5 (#8–#10), **zinc-plated or stainless** | 2–4 | Two to hang the box by its mounting lugs, plus two to join the drop strap to the crossbar on a two-hole plate. These are the only metal touching the aluminium; a nylon washer or a dab of grease under each head slows corrosion where the two metals meet. | $2 |
+
+### 2.5.3 Target shield and antenna mast
+
+| Item | Qty | Notes | ~Cost |
+| --- | --- | --- | --- |
 | Steel shield, such as 1/4 in steel angle | | Covers the box from bullet splash. | varies |
 | Mast or pole for the target antenna, 1–2 m | 1 | Plus a 2–3 m pole at the firing line if you want more range. | varies |
-| Conformal coating spray, hot glue or RTV, foam padding | | Shock-proofing the boards in the box. | $10 |
-| **The receiver rows below are in addition to the target enclosure parts above.** The receiver needs its own set; don't take any of them from the target's. | | | |
-| **Receiver, personal case (optional):** a printed Heltec V3 case, about 50 g of PETG, plus a protected Li-ion cell if the case has a battery bay | 1 | Pick a ready-made design with an SMA hole ([Step 10](Step-10-Enclosure-and-Mounting#1081-personal-case)). Check the cell's plug polarity before connecting it. | $0–10 |
-| **Receiver, range-mounted box (optional):** IP65/IP67 polycarbonate or ABS box about 100 × 70 × 50 mm, IP67 panel-mount USB-C socket with cap, M12 breather vent, desiccant | 1 | Plastic, not metal, or the Wi-Fi can't get out. Uses the receiver's bulkhead pigtail and the second coax run above ([Step 10](Step-10-Enclosure-and-Mounting#1082-range-mounted-box)). | $20–30 |
+
+### 2.5.4 Receiver, personal case (optional)
+
+See [Step 10](Step-10-Enclosure-and-Mounting#1081-personal-case).
+
+| Item | Qty | Notes | ~Cost |
+| --- | --- | --- | --- |
+| Printed Heltec V3 case | 1 | About 50 g of PETG. Pick a ready-made design with an SMA hole. | $0–2 |
+| Protected Li-ion cell | 1 | Only if the case has a battery bay. Check the cell's plug polarity before connecting it. | $5–8 |
+
+### 2.5.5 Receiver, range-mounted box (optional)
+
+See [Step 10](Step-10-Enclosure-and-Mounting#1082-range-mounted-box). This box uses the receiver's bulkhead pigtail and the second coax run from [2.1](#21-electronics-modules-and-radio).
+
+| Item | Qty | Notes | ~Cost |
+| --- | --- | --- | --- |
+| IP65/IP67 polycarbonate or ABS box, about 100 × 70 × 50 mm | 1 | Plastic, not metal, or the Wi-Fi can't get out. | $8–12 |
+| IP67 panel-mount USB-C socket with tethered cap | 1 | | $5–10 |
+| ePTFE breather vent, M12 | 1 | | $3 |
+| Silica gel desiccant pack | 1 | | $1 |
 
 ## 2.6 The plate
 
