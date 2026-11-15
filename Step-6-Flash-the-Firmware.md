@@ -64,7 +64,7 @@ All of these have sensible defaults for a single system in the US. Change them o
 
 | Setting | Where | Default | Change it if |
 | --- | --- | --- | --- |
-| LoRa band `kLoraFreqMHz` | [lib/OpenGongProto/OpenGongProto.h](https://github.com/somekid6/OpenGong/blob/main/firmware/lib/OpenGongProto/OpenGongProto.h) | 915 | You are in the EU: set 868, and lower `kLoraPowerDbm` to 14 or less to meet the +14 dBm ERP limit |
+| LoRa band `OG_BAND` | [platformio.ini](https://github.com/somekid6/OpenGong/blob/main/firmware/platformio.ini) | 915 | You are in the EU: set 868. This also lowers the power to +14 dBm to meet the 25 mW ERP limit. |
 | Network ID `OG_NET_ID` | [platformio.ini](https://github.com/somekid6/OpenGong/blob/main/firmware/platformio.ini) | 1 | Two OpenGong systems share a range: give each its own number |
 | Wi-Fi name and password `OG_WIFI_SSID` / `OG_WIFI_PASS` | platformio.ini, receiver section | OpenGong / opengong | Two systems share a range, or you want your own name. The password needs 8 or more characters. |
 | Battery enable `kVbatCtrlOn` | [src/target/board.h](https://github.com/somekid6/OpenGong/blob/main/firmware/src/target/board.h) | LOW | Your board is a Heltec V3.2: set `HIGH`. Only affects the battery reading, which is meaningless on a USB power bank anyway. |

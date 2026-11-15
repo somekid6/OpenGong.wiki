@@ -57,7 +57,7 @@ Hold the Heltec's PRG button while plugging in USB, then upload. Check the USB c
 <summary><b>Receiver hears nothing</b></summary>
 
 - Antennas attached on both boards and screwed down.
-- Both boards flashed with the same `kLoraFreqMHz` and `OG_NET_ID`. A change to either needs both boards reflashed.
+- Both boards flashed with the same `OG_BAND` and `OG_NET_ID`. Each board prints `freq_mhz` and `net` in its boot line on USB. A change to either needs both boards reflashed.
 - The receiver's OLED should show it booted; if its serial monitor is open, it prints a `status` line when it hears the target's 30-second heartbeat.
 - Try `sim P0` from the target's serial monitor with the boards a few metres apart. If nothing arrives, swap the boards' roles by reflashing to rule out a dead radio.
 
