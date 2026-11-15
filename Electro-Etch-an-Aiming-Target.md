@@ -1,6 +1,6 @@
-A bare or freshly painted plate gives you nothing precise to aim at, so your groups wander around a guessed centre. An etched target fixes that: a shallow pattern of rings and a centre mark, cut into the front face with ferric chloride, that lines up exactly with the sensor ring's centre. Because the lines are recessed, they hold paint and stay visible through many repaints, and the point you aim at is the same point the web app treats as 0, 0. Alternatively you can leave it without paint for a more challenging to see, persistent mark.
+A bare or freshly painted plate gives you nothing precise to aim at, so your groups wander around a guessed centre. An etched target fixes that: a shallow pattern of rings and a centre mark, cut into the front face, that lines up exactly with the sensor ring's centre. Because the lines are recessed, they hold paint and stay visible through many repaints, and the point you aim at is the same point the web app treats as 0, 0. Alternatively you can leave it without paint for a more challenging to see, persistent mark.
 
-Etching is a cold chemical process. It doesn't heat the steel, so it leaves the plate's hardness alone, unlike drilling, grinding hard or welding (which you should never do to AR500).
+Electro-etching uses a low-voltage DC supply and salt water to dissolve steel only where the stencil leaves it bare. It needs no corrosive chemicals, the waste is salt water and rust, and it etches only while current flows, so you stay in control of the depth. It's also a cold process. It doesn't heat the steel, so it leaves the plate's hardness alone, unlike drilling, grinding hard or welding (which you should never do to AR500).
 
 > [!WARNING]
 > **Work in progress.** This method hasn't been tested on a finished OpenGong plate. Try it on an offcut first if you can.
@@ -9,21 +9,28 @@ Etching is a cold chemical process. It doesn't heat the steel, so it leaves the 
 
 | Item | Notes |
 | --- | --- |
-| Ferric chloride solution | Sold as PCB etchant, usually about 40%. 250–500 ml is plenty for one plate. |
+| Low-voltage DC power supply, 6–12 V, at least 1–3 A | A bench power supply, an old manual (non-"smart") car battery charger, or a 12 V DC wall adapter. Many smart chargers won't output anything unless they detect a battery. **Never connect anything directly to mains.** |
+| Two leads with alligator clips | To connect the supply to the plate and to the cathode |
+| Cathode: a scrap of **mild steel** | Flat, a bit larger than your design if possible (see [Etch](#6-etch)). Don't use stainless steel. |
+| Cotton cloth, felt or a few layers of paper towel | Wrapped around the cathode to make the etching pad |
+| Rubber band or tape | Holds the pad on the cathode |
+| Table salt and warm water | About 1–2 tablespoons of salt per cup (250 ml) of water. Non-iodised salt is fine but not required. |
 | Resist (stencil) | Adhesive vinyl cut on a vinyl cutter (Cricut, Silhouette or similar) is the easiest. Alternatives: vinyl electrical tape and a craft knife, or a coat of enamel paint or nail polish with the design scratched through. |
-| Masking tape and plastic sheet | To protect the rest of the plate, its edges and the back face |
-| Plumber's putty or modelling clay | Optional. Builds a dam around the design so the etchant can pool. |
+| Masking tape | To cover bare steel around the stencil that the pad might touch |
 | 120–400 grit sandpaper, isopropyl alcohol | Surface prep |
-| Baking soda | Neutralising the etchant and the plate afterwards |
-| Plastic tray, plastic or glass containers, foam brush or cotton swabs | **No metal containers or tools.** Ferric chloride eats them. |
-| Nitrile gloves, safety glasses, old clothes | Ferric chloride is corrosive and stains skin, clothes, concrete and stainless steel permanently |
+| Plastic bowl, paper towels | For the salt water and wiping off sludge |
+| Gloves and safety glasses | Salt water is harmless, but the sludge stains and the work involves live leads |
 | Contrasting paint | To fill the etched lines afterwards |
 
 ## 1. Choose when to do it
 
 **Best: before [Step 7](Step-7-Glue-and-Wire-the-Sensors).** The plate is bare, nothing can be damaged, and you can flip it freely.
 
-**After the sensors are glued:** still possible, since the etch goes on the front face and the sensors are on the back. Take the electronics box and pods off, lay the plate face up on blocks so the sensors and leads hang clear, and keep every drop of etchant away from the back face. The piezo discs, solder joints and cables won't survive a splash. Don't re-seat or knock the jig-placed sensors while you work.
+**After the sensors are glued:** still possible, since the etch goes on the front face and the sensors are on the back. But current flows through the whole plate, and the piezo discs' brass backs may be electrically connected to it, so:
+
+- **Unplug every sensor lead from the electronics box** and take the box and pods off before you connect the power supply.
+- Lay the plate face up on blocks so the sensors and leads hang clear, and keep the salt water off the back face.
+- Don't re-seat or knock the jig-placed sensors while you work.
 
 ## 2. Find the ring centre on the front face
 
@@ -54,38 +61,46 @@ Remember the stencil is a **mask**: the vinyl stays where you want bare, unetche
 ## 4. Prepare the face
 
 1. Strip any paint from the area with paint stripper or 120 grit.
-2. Sand the area to bright, even metal, finishing with 400 grit. Mill scale and rust resist the etchant and give patchy lines, so get all of it off.
-3. Wipe with isopropyl alcohol and let it dry. Don't touch the cleaned area with bare fingers.
+2. Sand the area to bright, even metal, finishing with 400 grit. Mill scale and rust don't conduct well and give patchy lines, so get all of it off.
+3. Sand a small bare spot on the plate's edge or inside a hanger hole for the positive clip, so it makes a good electrical contact.
+4. Wipe with isopropyl alcohol and let it dry. Don't touch the cleaned area with bare fingers.
 
 As in Step 7, bare AR500 starts to oxidise within hours, so **etch the same day you sand.**
 
 ## 5. Apply the stencil
 
 1. Apply the vinyl with transfer tape, lining up its registration lines with your pen lines and its centre with your centre mark.
-2. Burnish every edge firmly with a plastic card or a fingernail. Any lifted edge lets etchant creep under and blurs the line.
+2. Burnish every edge firmly with a plastic card or a fingernail. Any lifted edge lets salt water creep under and blurs the line.
 3. Peel off the stencil's registration lines if they were cut as etch lines and you don't want them in the steel.
-4. Mask everything outside the stencil with tape and plastic sheet, including the plate edges and the hanger holes. If the sensors are already glued, cover the whole back face as well.
-5. Optional: press a ring of plumber's putty around the design, about 10 mm high, to make a shallow pool.
+4. Mask any bare steel around the stencil that the pad could touch with tape.
 
 ## 6. Etch
 
-Work outdoors or in a well-ventilated space, with gloves and glasses on.
+Work in a well-ventilated space, away from flames and sparks. The process gives off small amounts of hydrogen, and a trace of chlorine from the salt.
 
-1. Lay the plate face up and level, on a plastic sheet or tray.
-2. Warm the ferric chloride by standing its bottle in hot tap water for a few minutes. Warm etchant (about 40–50 °C) works much faster than cold. Never heat it on a stove or in a microwave.
-3. Pour or brush the etchant over the design so every exposed line is covered.
-4. Keep it moving. Every few minutes, dab or brush the lines gently with a foam brush or swab to carry away the sludge that forms. Still etchant slows down and etches unevenly.
-5. Check the depth after 15 minutes: soak up the etchant from a small area with a paper towel and look at a line edge-on, or feel it with a fingernail. Aim for **about 0.1–0.2 mm**, enough to catch a fingernail and hold paint. That typically takes 20–60 minutes, depending on temperature and the strength of the solution.
-6. Don't over-etch. Deeper doesn't make the lines more visible, it only undercuts the stencil and widens them.
+1. **Make the pad.** Wrap the mild steel cathode in 3–4 layers of cotton cloth or felt and hold it on with a rubber band or tape. No bare metal should be able to touch the plate. Ideally the pad covers the whole design, so every line etches at the same rate. If it's smaller, work around the design in sections and give each section the same number of passes.
+2. **Make the electrolyte.** Dissolve the salt in warm water in a plastic bowl.
+3. **Connect, with the supply off:**
+   - **Positive (+) to the plate**, on the spot you sanded in step 4. The plate is the anode, which is the side that gets etched.
+   - **Negative (−) to the cathode.**
 
-## 7. Neutralise and clean up
+   If the leads are the wrong way round, the steel scrap inside the pad gets etched instead of the plate: the pad turns brown but the lines don't get any deeper. Turn the supply off, swap the leads and try again.
+4. Dip the pad in the salt water until it's soaked but not dripping.
+5. Turn the supply on and **press the pad flat onto the stencil for 5–15 seconds.** You should see fine bubbles and brown sludge forming at the lines.
+6. Lift the pad, wipe the sludge off the lines with a damp paper towel, re-wet the pad, and repeat. Rinse the pad when it gets brown. The sludge insulates the steel and slows the etch.
+7. Check the depth every few passes: wipe a line clean and look at it edge-on, or feel it with a fingernail. Aim for **about 0.1–0.2 mm**, enough to catch a fingernail and hold paint. That typically takes a few minutes in total, depending on the supply's current and the size of the design.
+8. Don't over-etch. Deeper doesn't make the lines more visible, it only undercuts the stencil and widens them.
+9. Turn the supply off before you disconnect anything.
 
-1. Soak up the etchant with paper towels and put them in a plastic bag.
-2. Flood the area with a solution of baking soda in water (a few tablespoons per litre) and let it fizz for a minute. Then rinse with plenty of clean water.
-3. Peel off the stencil and masking. Rinse again, then dry the plate thoroughly straight away.
-4. Wipe the face with isopropyl alcohol.
+If it's etching very slowly, check that the positive clip has a clean, bare contact, add more salt, or use a supply with more current.
 
-**Disposal.** Used ferric chloride contains dissolved iron and copper and is hazardous waste in most places. Don't pour it down a drain or onto the ground, and don't put it in a stainless steel sink. Neutralise it with baking soda or washing soda until it stops fizzing, let the sludge settle, and take it to your local household hazardous waste site. Unused etchant can go back in its bottle and be reused.
+## 7. Clean up
+
+1. Rinse the area with plenty of clean water and wipe off any sludge.
+2. Peel off the stencil and masking. Rinse again, then **dry the plate thoroughly straight away**. Salt water makes bare steel flash-rust quickly.
+3. Wipe the face with isopropyl alcohol.
+
+**Disposal.** The used salt water holds iron hydroxide (rust) sludge. Let it settle, pour off the water down the drain with plenty of running water, and put the sludge in the household rubbish with the paper towels. Don't pour it onto plants or a lawn, because of the salt.
 
 ## 8. Fill the lines and protect the plate
 
@@ -107,8 +122,11 @@ If the centre is off by a few mm, enter the offset in the web app's target setup
 
 ## Safety notes
 
-- Ferric chloride is corrosive to skin and eyes. Wear gloves and glasses, and rinse any splash with plenty of water.
-- Keep etchant, rinse water and sludge away from children, pets, drains and the plate's electronics.
+- Use only a low-voltage DC supply (12 V or less). Never wire the plate, the pad or the salt water to mains power.
+- Turn the supply off before connecting or disconnecting the clips, and don't let the two clips touch each other.
+- Work in a well-ventilated space, away from flames and sparks, because of the hydrogen and trace chlorine.
+- Use **mild steel**, not stainless, for the cathode, and never make stainless the positive (+) side. Electro-etching stainless steel in salt water can release hexavalent chromium, which is toxic.
+- Keep salt water and sludge away from the plate's electronics, and disconnect the sensors from the box before etching a plate with sensors glued on.
 - An etched line is a tiny groove. Keep the etch shallow and the lines narrow, and don't etch large solid areas. If your plate maker says not to mark the face, follow their advice.
 - Etching doesn't change the plate's ammunition rating. Keep following the plate-rating table in [Step 11](Step-11-Range-Setup-and-First-Shots).
 

@@ -18,7 +18,7 @@
 
 **[Accessories and Tips](Accessories-and-Tips)**
 
-- [Acid-Etch an Aiming Target](Acid-Etch-an-Aiming-Target)
+- [Electro-Etch an Aiming Target](Electro-Etch-an-Aiming-Target)
 - [Open a Terminal](Open-a-Terminal)
 - [Soldering Surface Mount Parts](Soldering-Surface-Mount-Parts)
 
