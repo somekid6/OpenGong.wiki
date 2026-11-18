@@ -124,7 +124,7 @@ Some cases that fit. Other people made these, so check each licence before you s
 
 - The Heltec has its own charger and a 2-pin JST SH 1.25 mm battery socket that charges over USB-C. Cells sold with that plug don't follow one polarity standard. **Before plugging a cell in, check that its red lead lines up with the + mark on the board.** A reversed cell destroys the board.
 - Use a protected cell (one with a built-in protection circuit).
-- The Wi-Fi network stays on the whole time, so expect a draw of roughly 100 mA. That's about 8–10 hours from a 1000 mAh cell, and a full day from a 3000 mAh 18650. These are estimates, so time yours on the bench before relying on it.
+- The Wi-Fi network stays on the whole time, so expect a draw of roughly 100 mA. That's about 8–10 hours from a 1000 mAh cell, and a full day from a 3000 mAh cell. These are estimates, so time yours on the bench before relying on it.
 
 ### 10.8.2 Range-mounted box
 

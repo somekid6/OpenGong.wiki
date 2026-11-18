@@ -1,4 +1,4 @@
-Calibration measures two things the jig can't give you: the **wave speed** in your plate and each channel's **fixed delay** (cable, sensor and glue differences). It takes about fifteen minutes with the jig and the centre punch. The fit runs on the target board itself, so no laptop is needed, and you can run it from a phone at the firing line.
+Calibration measures two things the jig can't give you: the **wave speed** in your plate and each channel's **fixed delay** (cable, sensor and glue differences). It takes about 10 minutes with the jig and the centre punch. The fit runs on the target board itself, so no laptop is needed, and you can run it from a phone at the firing line.
 
 Recalibrate for every plate, after re-gluing a sensor, and whenever the held-out check drifts.
 
@@ -81,7 +81,7 @@ Variants: `cal fit fixv` fits only the delays and keeps the current wave speed. 
 5. Apply the fit, then tap each square guide H1, H2 and H4 to check it. Aim for a mean error under 2 mm.
 6. Save the values on the target, or discard them to go back to the saved ones.
 
-The wizard sends the same commands as Option A. Commands over LoRa aren't acknowledged, so if the page reports no reply, resend; the wizard never resends `cal undo` by itself. The wizard uses the default jig's guide names, so a modified ring still needs the console with numeric coordinates.
+The wizard sends the same commands as Option A. Commands over LoRa aren't acknowledged, so the wizard resends a command up to twice when no reply arrives. It resends with the same sequence number, and the target answers a repeat with its saved reply instead of running it again, so a retried `cal at` or `cal undo` can't add or remove an extra tap. The wizard uses the default jig's guide names, so a modified ring still needs the console with numeric coordinates.
 
 **Edit values by hand**, in the same panel, sets the wave speed, thickness, aim point, delays and sensor positions directly.
 

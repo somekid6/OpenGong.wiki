@@ -92,8 +92,9 @@ Up to 4 devices can join. Wi-Fi range from the Heltec's small antenna is roughly
 | `no_fix` | The solver failed |
 | `cal` | Calibration tap |
 | `sim` | Synthetic shot |
+| `check` | Calibration check tap; left out of the group |
 
-Flagged shots get an amber ring and a note in the app. `sim` shots draw dashed; `cal` and `no_fix` are listed but not plotted.
+Flagged shots get an amber ring and a note in the app. `sim` shots draw dashed; `cal`, `check` and `no_fix` are listed but not plotted.
 
 ## 11.7 Between sessions
 
