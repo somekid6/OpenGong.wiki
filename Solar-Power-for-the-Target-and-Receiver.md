@@ -12,16 +12,7 @@ This is a separate project from the main build and has its own parts list. It do
 
 The target and the receiver are hundreds of metres apart, so each one gets its **own** complete system. Both are built the same way:
 
-```
- Solar panel ──MC4 cables──► Charge controller ◄── fuse ── 12 V LiFePO4 battery
-                              │  PV in      BATT │
-                              │                  │
-                              └─ LOAD out (low-voltage disconnect)
-                                     │
-                                12 V → 5 V USB converter
-                                     │
-                              USB cable ──► Heltec USB-C (target box or receiver box)
-```
+![Solar wiring: panel through MC4 connectors to the charge controller's PV terminals; controller BATT terminals to a 12 V LiFePO4 battery with a 5 A fuse on the positive lead; controller LOAD terminals to a 12 V to 5 V USB converter; USB cable to the Heltec V3. Connect battery, then load, then panel.](images/solar-wiring.svg)
 
 - The **panel** charges the battery during the day.
 - The **charge controller** charges the battery correctly and stops it overcharging. Its **load output** switches the boards off before the battery is run flat, and back on once the sun has recharged it.
