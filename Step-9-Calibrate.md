@@ -75,7 +75,7 @@ Variants: `cal fit fixv` fits only the delays and keeps the current wave speed. 
 ![The calibration wizard on guide P2, with the jig drawn as seen from behind the plate](images/webapp-phone-calibration-tap.png)
 
 1. Join the receiver's Wi-Fi and open the web app ([Step 6](Step-6-Flash-the-Firmware#65-try-the-web-app)).
-2. Open **Target calibration**. It reads the target's current values and offers **Start guided calibration**.
+2. Open **Target calibration** and press **Start guided calibration**. It reads the target's current values first, so the fit can be compared with them.
 3. Tap each round guide P0–P5 3–5 times. A diagram of the jig, drawn from the back, shows which guide is next, and each tap appears as it is recorded. **Undo last tap** removes a slip.
 4. The target fits the wave speed and delays. The page shows the fitted values next to the old ones, plus each guide's error.
 5. Apply the fit, then tap each square guide H1, H2 and H4 to check it. Aim for a mean error under 2 mm.

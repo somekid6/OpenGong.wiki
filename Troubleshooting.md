@@ -167,7 +167,7 @@ One sensor is off. Compare the fitted delays with the previous calibration; a de
 <details>
 <summary><b>Calibration from the phone stalls</b></summary>
 
-The LoRa reply was lost. The web app already resends each command twice before it gives up, and the target runs a resent command only once. Once the app gives up, though, pressing the button again sends a new command, which the target runs again. For most buttons that's harmless, but not for **Undo**: if the undo did run, a second press removes another tap. When an undo gets no reply, the wizard re-reads the tap counts from the target (`cal list`); check the counts it shows before you press Undo again. If it keeps happening, run the signal range test; the calibration relay needs a healthy link.
+The LoRa reply was lost. The web app already resends each command twice before it gives up, and the target runs a resent command only once. Once the app gives up, though, pressing the button again sends a new command, which the target runs again. For most buttons that's harmless, but not for **Undo last tap**: if the undo did run, a second press removes another tap. When an undo gets no reply, the wizard re-reads the tap counts from the target (`cal list`); check the counts it shows before you press Undo again. If it keeps happening, run the signal range test; the calibration relay needs a healthy link.
 
 </details>
 
