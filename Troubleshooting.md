@@ -217,7 +217,7 @@ Hits inside the hold-off are not recorded: 4 per second at 250 ms, 2 at 500 ms. 
 <details>
 <summary><b>Accuracy drifts over a session</b></summary>
 
-Watch each channel's residuals. A rising residual on one channel usually means its disc is working loose under repeated shock. Re-glue and recalibrate. Also inspect the plate for cratering near that sensor.
+Open **Sensor health** in the web app. It counts how often each sensor missed a shot or was dropped for a bad time over the last 20 live shots, and shows a warning such as "Sensor S3 missed 5 of the last 20 shots" when one sensor keeps failing. A sensor that keeps missing or getting dropped, or a rising residual on one channel, usually means its disc is working loose under repeated shock. Re-glue and recalibrate, then press **Reset counts**. If a sensor hasn't fired at all, check its cable and plug before the bond. Also inspect the plate for cratering near that sensor.
 
 </details>
 

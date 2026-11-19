@@ -94,7 +94,7 @@ Up to 4 devices can join. Wi-Fi range from the Heltec's small antenna is roughly
 | `sim` | Synthetic shot |
 | `check` | Calibration check tap; left out of the group |
 
-Flagged shots get an amber ring and a note in the app. `sim` shots draw dashed; `cal`, `check` and `no_fix` are listed but not plotted.
+Flagged shots get an amber ring and a note in the app. `sim` shots draw dashed; `cal`, `check` and `no_fix` are listed but not plotted. For `missing_ch` and `dropped_ch` the note names the sensor, for example "missed S3". An occasional one is normal, but if the same sensor keeps showing up, the app's **Sensor health** panel warns you to check its bond.
 
 ## 11.7 Between sessions
 
