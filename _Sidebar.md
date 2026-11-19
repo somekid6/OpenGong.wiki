@@ -20,6 +20,7 @@
 
 - [Electro-Etch an Aiming Target](Electro-Etch-an-Aiming-Target)
 - [Open a Terminal](Open-a-Terminal)
+- [Solar Power for the Target and Receiver](Solar-Power-for-the-Target-and-Receiver)
 - [Soldering Surface Mount Parts](Soldering-Surface-Mount-Parts)
 
 ---

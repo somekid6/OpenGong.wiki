@@ -139,7 +139,7 @@ A receiver that stays at the range is outdoors all year, just like the target bo
 - **Don't leave a battery in it.** A lithium cell left in the box bakes in summer, can't be charged below freezing, and nobody is around to watch it. Bring the power with you instead:
   - **Plug in on the day (recommended).** Fit an IP67 panel-mount USB-C socket with a tethered cap on the bottom face. Bring a power bank, keep it under the bench, plug it in when you arrive and take it home when you leave. The bank must not switch itself off at low current ([Step 2](Step-2-Parts-and-Tools#21-electronics-modules-and-radio)).
   - **Range power.** If the range has an outdoor outlet, use an outdoor-rated USB supply in its own weatherproof box, on a GFCI/RCD-protected outlet.
-  - Running it unattended around the clock needs about 12 Wh a day. That means solar and a battery sized for cloudy weeks, which this guide doesn't cover.
+  - Running it unattended around the clock needs about 12 Wh a day. That means solar and a battery sized for cloudy weeks, kept in a separate box: see the accessory guide [Solar Power for the Target and Receiver](Solar-Power-for-the-Target-and-Receiver).
 - **Change the Wi-Fi name and password.** The web app has no login beyond the Wi-Fi password, and anyone on the network can clear shots or start a calibration. The default password `opengong` is published in this wiki. Set your own `OG_WIFI_SSID` and `OG_WIFI_PASS` before flashing a receiver that stays at a shared range ([Step 6](Step-6-Flash-the-Firmware)).
 - **Theft and tampering.** Fix the box to its post with security screws, or put a padlock through the flange.
 
