@@ -65,7 +65,7 @@ A **12 V 12 Ah LiFePO4** battery (154 Wh) covers about six days at 20 Wh/day. A 
 
 **Panel: worst-month sun**
 
-Size the panel for the darkest month you want to run in, not the yearly average. Look up your site's **peak sun hours** (kWh/m² per day) for that month with [NREL PVWatts](https://pvwatts.nrel.gov/) (US and worldwide) or the [Global Solar Atlas](https://globalsolaratlas.info/). Winter values of 1.5–3 hours are common in the northern US and Europe.
+Size the panel for the darkest month you want to run in, not the yearly average. Look up your site's **peak sun hours** (kWh/m² per day) for that month with [PVWatts](https://pvwatts.nlr.gov/) (US and worldwide) or the [Global Solar Atlas](https://globalsolaratlas.info/). Winter values of 1.5–3 hours are common in the northern US and Europe.
 
 ```
 panel W to break even = daily Wh ÷ (peak sun hours × 0.75)
@@ -119,7 +119,7 @@ Lithium batteries must **not be charged below 0 °C (32 °F)**. Doing so plates 
 
 ## 5. Wire it
 
-Read the manual for your charge controller first. The order of connections matters to most of them. Victron's free book [Wiring Unlimited](https://www.victronenergy.com/blog/2019/09/03/wiring-unlimited/) is a good general guide to fusing, wire size and voltage drop if any of this is new.
+Read the manual for your charge controller first. The order of connections matters to most of them. Victron's free book [Wiring Unlimited](https://www.victronenergy.com/blog/2019/09/03/wiring-unlimited) is a good general guide to fusing, wire size and voltage drop if any of this is new.
 
 1. **Plan the box layout.** Battery at the bottom, strapped or bracketed so it can't move. Controller on the back wall with a few centimetres clear above and below for cooling. Converter beside it. Drill the glands and vent in the **bottom face only**.
 2. **Fit the fuse holder** on the battery's positive lead, within about 15 cm of the terminal. Leave the fuse **out** for now.
@@ -165,7 +165,7 @@ A range-mounted receiver ([Step 10, section 10.8.2](Step-10-Enclosure-and-Mounti
 
 ## Further reading
 
-- [Victron Wiring Unlimited](https://www.victronenergy.com/blog/2019/09/03/wiring-unlimited/): free book on DC wiring, fusing, cable sizing and small solar systems.
-- [NREL PVWatts](https://pvwatts.nrel.gov/) and the [Global Solar Atlas](https://globalsolaratlas.info/): sun hours for your site, month by month.
+- [Victron Wiring Unlimited](https://www.victronenergy.com/blog/2019/09/03/wiring-unlimited): free book on DC wiring, fusing, cable sizing and small solar systems.
+- [PVWatts](https://pvwatts.nlr.gov/) and the [Global Solar Atlas](https://globalsolaratlas.info/): sun hours for your site, month by month.
 - [Battery University BU-410](https://batteryuniversity.com/article/bu-410-charging-at-high-and-low-temperatures): why lithium can't be charged in the cold.
 - [Victron SmartSolar MPPT 75/10–100/20 manual](https://www.victronenergy.com/media/pg/Manual_SmartSolar_MPPT_75-10_up_to_100-20/en/technical-specifications.html): an example controller's specifications, including self-consumption and load output.
