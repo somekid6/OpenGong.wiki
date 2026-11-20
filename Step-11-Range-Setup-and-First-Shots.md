@@ -96,6 +96,8 @@ Up to 4 devices can join. Wi-Fi range from the Heltec's small antenna is roughly
 
 Flagged shots get an amber ring and a note in the app. `sim` shots draw dashed; `cal`, `check` and `no_fix` are listed but not plotted. For `missing_ch` and `dropped_ch` the note names the sensor, for example "missed S3". An occasional one is normal, but if the same sensor keeps showing up, the app's **Sensor health** panel warns you to check its bond.
 
+**Impact heard but not placed.** If fewer than `minch` sensors (default 4) fire, the target can't place the hit, so no shot appears on the plot. Instead the app shows a banner such as "Impact heard but not placed (14:02:11). Only 3 of 5 sensors picked it up (4 needed to place a shot); S3, S5 didn't fire." The receiver's screen shows "not placed" for 5 s. Tap **OK** to dismiss the banner. A hit near the plate edge, fragments striking the stand or shots on nearby steel can cause one now and then. If it keeps happening on hits that should count, see [Troubleshooting](Troubleshooting#the-app-says-impact-heard-but-not-placed). Several in quick succession show as one banner, for example "3 impacts heard but not placed".
+
 ## 11.7 Between sessions
 
 - Recalibrate when a held-out check drifts, after re-gluing a sensor, and for every new plate.

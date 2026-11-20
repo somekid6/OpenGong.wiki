@@ -125,7 +125,7 @@ Check in order: the screw terminal (left is signal, right is GND and shield), th
 <details>
 <summary><b>Taps are rejected (<code>"type":"reject"</code>)</b></summary>
 
-Fewer than `minch` channels (default 4) fired within the 200 µs window. Tap harder and squarely, raise the gain or lower VTH, or find the dead channel.
+Fewer than `minch` channels (default 4) fired within the 200 µs window. Tap harder and squarely, raise the gain or lower VTH, or find the dead channel. In the web app, a reject shows as an "Impact heard but not placed" banner that names the sensors that didn't fire.
 
 </details>
 
@@ -210,6 +210,20 @@ Something is touching the plate: a cable slapping it, the box knocking it, a pod
 <summary><b>Shots during fast strings are missing</b></summary>
 
 Hits inside the hold-off are not recorded: 4 per second at 250 ms, 2 at 500 ms. At SF9 the radio also falls behind fast strings; the queue absorbs about 15 shots and then drains at about 3 per second.
+
+</details>
+
+<a name="the-app-says-impact-heard-but-not-placed"></a>
+<details>
+<summary><b>The app says "Impact heard but not placed"</b></summary>
+
+The target heard a hit, but fewer than `minch` sensors (default 4) fired within the 200 µs window, so it couldn't place it. The banner names the sensors that didn't fire.
+
+- **Now and then, on edge hits or with others shooting nearby:** normal. Fragments striking the stand and shots on nearby steel trigger a sensor or two without being a hit on the plate.
+- **The same sensor keeps showing up as not firing:** its disc is probably working loose, or its cable or plug has a fault. Check **Sensor health** too, then follow [Accuracy drifts over a session](#accuracy-drifts-over-a-session).
+- **Different sensors each time, on solid hits:** the thresholds may be set too high for this plate and distance. Raise the gain or lower VTH a little, then recheck on the bench that the plate stays quiet ([Edge counts climb with the plate quiet](#edge-counts-climb-with-the-plate-quiet)).
+
+The target sends at most one notice every 2 s, so a burst shows as a single banner with a count. If a notice is lost over the radio, the banner still appears after the target's next 30 s status, but without the sensor names. Both boards need firmware from 2026-11-19 or later; an older receiver ignores the notices.
 
 </details>
 
